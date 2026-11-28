@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28T00:00:00Z",
- "count": 377,
+ "count": 376,
  "events": [
   {
    "id": "2026-seattle-ghost-marathon-half-50k-2026-11-28",
@@ -158,6 +158,35 @@
    "group_order": 0
   },
   {
+   "id": "saturday-morning-miles-2026-11-28",
+   "name": "Saturday Morning Miles",
+   "date": "2026-11-28",
+   "time": "8:00 AM",
+   "type": "Club Run",
+   "distances": "All distances",
+   "distance_tags": [],
+   "location": "MOHAI parking lot",
+   "org": "Club Seattle Runners Division",
+   "desc": "Saturday long run, all distances welcome. Check Heylo for collab events.",
+   "url": "https://www.heylo.com/g/d1fdc906-b4d4-4ac4-9788-cd7b5df4b691",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": true,
+   "schedule": "Every Sat",
+   "source": "manual",
+   "image": "",
+   "community_id": "",
+   "group": "this-week",
+   "group_label": "This week",
+   "group_order": 0,
+   "coords": [
+    47.6275,
+    -122.336
+   ]
+  },
+  {
    "id": "2026-seattle-kids-marathon-2026-11-28",
    "name": "2026 Seattle Kids Marathon",
    "date": "2026-11-28",
@@ -216,37 +245,6 @@
    "coords": [
     47.6806,
     -122.3287
-   ]
-  },
-  {
-   "id": "seattle-marathon-shake-out-2026-11-28",
-   "name": "Seattle Marathon Shake Out",
-   "date": "2026-11-28",
-   "time": "9:00 AM",
-   "type": "Brand Event",
-   "distances": "",
-   "distance_tags": [
-    "Marathon"
-   ],
-   "location": "1150 Fairview Avenue North, Seattle",
-   "org": "Club Seattle Runners Division",
-   "desc": "Join CSRD, New Balance, and Shokz for a 2.75-mile run or walk filled with good company and race-weekend fun. Whether you’re racing Sunday, cheering…",
-   "url": "https://www.heylo.com/event/-P6lxe2jQiJ_OXIEptUV",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": false,
-   "schedule": "",
-   "source": "heylo",
-   "image": "https://heylo-s1.b-cdn.net/communities/d1fdc906-b4d4-4ac4-9788-cd7b5df4b691/events/f6711bca-3885-4612-9097-469c7ed86ef7.jpg",
-   "community_id": "d1fdc906-b4d4-4ac4-9788-cd7b5df4b691",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0,
-   "coords": [
-    47.62974,
-    -122.32908
    ]
   },
   {
@@ -2237,37 +2235,6 @@
    "coords": [
     47.97934,
     -122.2127
-   ]
-  },
-  {
-   "id": "gingerbread-kids-stroll-2026-12-12",
-   "name": "Gingerbread Kids Stroll",
-   "date": "2026-12-12",
-   "time": "9:00 AM",
-   "type": "Race",
-   "distances": "Gingerbread Stroll",
-   "distance_tags": [
-    "Kids"
-   ],
-   "location": "Puyallup, WA",
-   "org": "",
-   "desc": "Gingerbread Kids Stroll & Coloring Contest! Get ready for a morning of gingerbread fun at South Hill Mall! Join All Things Fun Sports! for the…",
-   "url": "https://runsignup.com/Race/WA/Puyallup/GingerbreadKidsStroll?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
-   "affiliate": true,
-   "affiliate_platform": "RunSignUp",
-   "price": "$20",
-   "free": false,
-   "recurring": false,
-   "schedule": "",
-   "source": "runsignup",
-   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-294514-1792450246.3754-0.bQ1P7g.png",
-   "community_id": "",
-   "group": "next-week",
-   "group_label": "Next week",
-   "group_order": 1,
-   "coords": [
-    47.1849,
-    -122.29214
    ]
   },
   {
