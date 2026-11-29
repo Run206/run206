@@ -35,35 +35,6 @@
    ]
   },
   {
-   "id": "all-crew-cheer-station-2026-11-29",
-   "name": "All Crew Cheer Station",
-   "date": "2026-11-29",
-   "time": "7:00 AM",
-   "type": "Club Run",
-   "distances": "",
-   "distance_tags": [],
-   "location": "2101 North Northlake Way, Seattle",
-   "org": "Club Seattle Runners Division",
-   "desc": "Join your local run clubs cheer squad to hype up the Seattle Marathon/Half runners. Come support and celebrate your fellow run club members by…",
-   "url": "https://www.heylo.com/event/-P74wcz2zu0Q5xAeGo3I",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": false,
-   "schedule": "",
-   "source": "heylo",
-   "image": "https://heylo-s1.b-cdn.net/communities/d1fdc906-b4d4-4ac4-9788-cd7b5df4b691/events/65f13ac6-2b39-418e-a4ee-893984a30eb2.jpg",
-   "community_id": "d1fdc906-b4d4-4ac4-9788-cd7b5df4b691",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0,
-   "coords": [
-    47.64755,
-    -122.33275
-   ]
-  },
-  {
    "id": "monday-morning-on-track-2026-11-30",
    "name": "Monday Morning On Track",
    "date": "2026-11-30",
@@ -11092,6 +11063,39 @@
    "coords": [
     47.67654,
     -122.20708
+   ]
+  },
+  {
+   "id": "2027-seattle-ghost-marathon-half-50k-2027-11-27",
+   "name": "2027 Seattle Ghost Marathon, Half & 50K",
+   "date": "2027-11-27",
+   "time": "7:00 AM",
+   "type": "Race",
+   "distances": "Half Marathon, Marathon, 50K",
+   "distance_tags": [
+    "Ultra",
+    "Marathon",
+    "Half"
+   ],
+   "location": "Seattle, WA",
+   "org": "",
+   "desc": "November 27, 2027, will be the 42nd running of the Seattle Ghost Marathon. It started in 1985 when the Seattle Marathon changed courses and moved…",
+   "url": "https://runsignup.com/Race/WA/Seattle/2026SeattleGhostMarathonHalf50K?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$110",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-242485-1732584020.2157-0.bNrsju.png",
+   "community_id": "",
+   "group": "2027-11",
+   "group_label": "November 2027",
+   "group_order": 24337,
+   "coords": [
+    47.60383,
+    -122.33006
    ]
   },
   {
