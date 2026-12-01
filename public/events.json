@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-01T00:00:00Z",
- "count": 375,
+ "count": 376,
  "events": [
   {
    "id": "brooks-run-club-2026-12-01",
@@ -10376,6 +10376,37 @@
    "coords": [
     47.53488,
     -122.0433
+   ]
+  },
+  {
+   "id": "carnation-s-run-for-the-pies-and-pints-5k-run-2027-07-04",
+   "name": "Carnation's Run for the Pies and Pints! 5k Run",
+   "date": "2027-07-04",
+   "time": "8:30 AM",
+   "type": "Race",
+   "distances": "5K, Walk",
+   "distance_tags": [
+    "5K"
+   ],
+   "location": "Carnation, WA",
+   "org": "",
+   "desc": "A Valley Tradition on the 4th of July for over 30 years! PRIZES Runners descend onto the farm to race for bragging rights of winning a famous…",
+   "url": "https://runsignup.com/Race/WA/Carnation/CarnationRunforthePies5k?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$30",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-52581-1782274723.4209-0.bQo1QJ.png",
+   "community_id": "",
+   "group": "2027-07",
+   "group_label": "July 2027",
+   "group_order": 24333,
+   "coords": [
+    47.64751,
+    -121.91294
    ]
   },
   {
