@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-02T00:00:00Z",
- "count": 376,
+ "count": 377,
  "events": [
   {
    "id": "wake-up-wednesday-2026-12-02",
@@ -9456,6 +9456,40 @@
    ]
   },
   {
+   "id": "cinco-de-mayo-run-5k-10k-13-1-seattle-2027-05-08",
+   "name": "Cinco De Mayo Run 5K/10K/13.1 SEATTLE",
+   "date": "2027-05-08",
+   "time": "7:30 AM",
+   "type": "Race",
+   "distances": "1 Mile, 5K, 10K, Half Marathon",
+   "distance_tags": [
+    "Half",
+    "10K",
+    "5K",
+    "Mile"
+   ],
+   "location": "Seattle, WA",
+   "org": "",
+   "desc": "Challenge yourself and celebrate resilience, community, and culture with the Cinco de Mayo Run! Whether you’re running for fun or for fitness, this…",
+   "url": "https://runsignup.com/Race/WA/Seattle/CincoDeMayoRun5K10KSEATTLE508?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$30–$45",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-288892-1789477675.7869-0.bQQumR.png",
+   "community_id": "",
+   "group": "2027-05",
+   "group_label": "May 2027",
+   "group_order": 24331,
+   "coords": [
+    47.60383,
+    -122.33006
+   ]
+  },
+  {
    "id": "run-for-chocolate-5k-10k-13-1-seattle-2027-05-08",
    "name": "Run for Chocolate 5k/10k/13.1 SEATTLE",
    "date": "2027-05-08",
@@ -10357,7 +10391,7 @@
    "id": "mudskipper-swimrun-lake-sammamish-and-the-lake-sammamish-open-water-swim-2027-06-26",
    "name": "Mudskipper SwimRun Lake Sammamish and the Lake Sammamish Open Water Swim",
    "date": "2027-06-26",
-   "time": "9:00 PM",
+   "time": "9:00 AM",
    "type": "Race",
    "distances": "",
    "distance_tags": [],
@@ -10414,8 +10448,8 @@
    ]
   },
   {
-   "id": "bainbridge-youth-services-fun-run-2026-2027-07-04",
-   "name": "Bainbridge Youth Services Fun Run 2026",
+   "id": "bainbridge-youth-services-fun-run-2027-07-04",
+   "name": "Bainbridge Youth Services Fun Run",
    "date": "2027-07-04",
    "time": "9:30 AM",
    "type": "Race",
