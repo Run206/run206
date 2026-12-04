@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T00:00:00Z",
- "count": 375,
+ "count": 376,
  "events": [
   {
    "id": "friday-lake-union-run-2026-12-04",
@@ -9069,6 +9069,39 @@
    "schedule": "",
    "source": "runsignup",
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-286246-1788173212.6614-0.bQLvUC.png",
+   "community_id": "",
+   "group": "2027-04",
+   "group_label": "April 2027",
+   "group_order": 24330,
+   "coords": [
+    47.60383,
+    -122.33006
+   ]
+  },
+  {
+   "id": "earth-day-run-2027-04-25",
+   "name": "Earth Day Run",
+   "date": "2027-04-25",
+   "time": "10:00 AM",
+   "type": "Race",
+   "distances": "5K, 10K, 15K, Half Marathon",
+   "distance_tags": [
+    "Half",
+    "10K",
+    "5K"
+   ],
+   "location": "Seattle, WA",
+   "org": "",
+   "desc": "Please visit https://magnusonseries.com for all the details.",
+   "url": "https://runsignup.com/Race/WA/Seattle/EarthDayRun3?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$6–$56",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-252339-1767395864.728-0.bPwfiy.jpg",
    "community_id": "",
    "group": "2027-04",
    "group_label": "April 2027",

@@ -1,54 +1,6 @@
 {
  "_version": 2,
  "events": {
-  "110566": {
-   "date": "2026-11-26",
-   "desc": "Kamiak High School, Harbour Pointe Boulevard, Mukilteo, WA - Thanksgiving Day, November 26th, 2026Kamiak High…",
-   "distances": "",
-   "image": "https://cdn.raceroster.com/event-logo/em3gqgfwhmxgqvrf._original.jpeg",
-   "location": "Mukilteo, WA",
-   "name": "2026 Mukilteo Turkey Trot",
-   "org": "",
-   "price": "",
-   "recurring": false,
-   "source": "raceroster",
-   "source_id": "rr-110566",
-   "time": "7:30 AM",
-   "type": "Race",
-   "url": "https://raceroster.com/events/2026/110566/2026-mukilteo-turkey-trot"
-  },
-  "112954": {
-   "date": "2026-11-29",
-   "desc": "The UW Medicine Seattle Marathon…",
-   "distances": "",
-   "image": "https://cdn.raceroster.com/event-logo/rnzjgtd6usbkjjuz._original.png",
-   "location": "Seattle, WA",
-   "name": "2026 UW Medicine Seattle Marathon and Half Marathon",
-   "org": "",
-   "price": "",
-   "recurring": false,
-   "source": "raceroster",
-   "source_id": "rr-112954",
-   "time": "7:00 AM",
-   "type": "Race",
-   "url": "https://raceroster.com/events/2026/112954/2026-uw-medicine-seattle-marathon-and-half-marathon"
-  },
-  "115515": {
-   "date": "2026-11-28",
-   "desc": "USA - Saturday, November 28, 2026Location: Bell Harbor, Pier…",
-   "distances": "",
-   "image": "https://cdn.raceroster.com/event-logo/vycuc7x7j25w9mwe._original.png",
-   "location": "Seattle, WA",
-   "name": "2026 Seattle Kids Marathon",
-   "org": "",
-   "price": "",
-   "recurring": false,
-   "source": "raceroster",
-   "source_id": "rr-115515",
-   "time": "9:00 AM",
-   "type": "Race",
-   "url": "https://raceroster.com/events/2026/115515/2026-seattle-kids-marathon"
-  },
   "116539": {
    "date": "2027-03-13",
    "desc": "Marina Park Public Beach, 25 Lakeshore Plaza, Kirkland, WA - Come join Lake Washington Physical Therapy and Cascade…",
@@ -64,22 +16,6 @@
    "time": "9:00 AM",
    "type": "Race",
    "url": "https://raceroster.com/events/2027/116539/2027-kirkland-shamrock-run"
-  },
-  "116954": {
-   "date": "2026-11-28",
-   "desc": "Magnuson Park, Sand Point Way Northeast, Seattle, WA 98115, U.S. - Love running? Love coffee? Why not both?Join us for…",
-   "distances": "",
-   "image": "https://cdn.raceroster.com/event-logo/wzcpspje7b7kra5p._original.png",
-   "location": "Seattle, WA",
-   "name": "Coffee Lovers Run 5K/10K/13.1 SEATTLE",
-   "org": "",
-   "price": "",
-   "recurring": false,
-   "source": "raceroster",
-   "source_id": "rr-116954",
-   "time": "7:30 AM",
-   "type": "Race",
-   "url": "https://raceroster.com/events/2026/116954/coffee-lovers-run-5k10k131-seattle"
   },
   "119057": {
    "date": "2026-12-12",
@@ -113,22 +49,6 @@
    "type": "Race",
    "url": "https://raceroster.com/events/2026/119108/a-merry-christmas-run-5k10k131-seattle"
   },
-  "120754": {
-   "date": "2026-11-27",
-   "desc": "USA - Volunteer for the UW Medicine Seattle Marathon and be part…",
-   "distances": "",
-   "image": "https://cdn.raceroster.com/event-logo/qv3apdtkpw57jdhb._original.png",
-   "location": "Seattle, WA",
-   "name": "UW Medicine Seattle Marathon Volunteers 2026",
-   "org": "",
-   "price": "",
-   "recurring": false,
-   "source": "raceroster",
-   "source_id": "rr-120754",
-   "time": "10:00 AM",
-   "type": "Race",
-   "url": "https://raceroster.com/events/2026/120754/uw-medicine-seattle-marathon-volunteers-2026"
-  },
   "138588": {
    "date": "2027-06-05",
    "desc": "Seward Park, 5900 Lake Washington Boulevard South, Seattle, WA, USA - Join us for our annual family-friendly run at Seward Park…",
@@ -144,22 +64,6 @@
    "time": "6:00 AM",
    "type": "Race",
    "url": "https://raceroster.com/events/2027/138588/2027-seattle-marathon-summer-events"
-  },
-  "139124": {
-   "date": "2026-11-27",
-   "desc": "Exhibit at Seattle Marathon Association Events!Get ready to…",
-   "distances": "",
-   "image": "https://cdn.raceroster.com/event-logo/4p2bxtbx6r2gwg4u._original.png",
-   "location": "Seattle, WA",
-   "name": "Seattle Marathon Vendors 2026",
-   "org": "",
-   "price": "",
-   "recurring": false,
-   "source": "raceroster",
-   "source_id": "rr-139124",
-   "time": "6:00 AM",
-   "type": "Race",
-   "url": "https://raceroster.com/events/2026/139124/seattle-marathon-vendors-2026"
   },
   "139169": {
    "date": "2027-01-16",
@@ -289,21 +193,53 @@
    "type": "Race",
    "url": "https://raceroster.com/events/2027/141977/sloth-run-5k10k131-seattle"
   },
-  "165998": {
-   "date": "2026-11-26",
-   "desc": "Kamiak High School, Harbour Pointe Boulevard, Mukilteo, WA",
+  "166506": {
+   "date": "2027-05-31",
+   "desc": "Marina Park Public Beach, 25 Lakeshore Plaza, Kirkland, WA - The 7 Hills of Kirkland has been a beloved Memorial Day…",
    "distances": "",
-   "image": "https://cdn.raceroster.com/event-logo/qqf6jefxtq3pnd5z._original.jpg",
-   "location": "Mukilteo, WA",
-   "name": "Mukilteo Turkey Trot 2026",
+   "image": "https://cdn.raceroster.com/event-logo/dbvskr3z93atv6n5._original.png",
+   "location": "Kirkland, WA",
+   "name": "7 Hills of Kirkland Charity Bicycle Ride 2027",
    "org": "",
    "price": "",
    "recurring": false,
    "source": "raceroster",
-   "source_id": "rr-165998",
-   "time": "",
+   "source_id": "rr-166506",
+   "time": "7:30 AM",
    "type": "Race",
-   "url": "https://raceroster.com/events/2026/165998/mukilteo-turkey-trot-2026"
+   "url": "https://raceroster.com/events/2027/166506/7-hills-of-kirkland-charity-bicycle-ride-2027"
+  },
+  "166709": {
+   "date": "2027-11-28",
+   "desc": "The UW Medicine Seattle Marathon…",
+   "distances": "",
+   "image": "https://cdn.raceroster.com/event-logo/w9zdrugsnctu6xyk._original.png",
+   "location": "Seattle, WA",
+   "name": "2027 UW Medicine Seattle Marathon and Half Marathon",
+   "org": "",
+   "price": "",
+   "recurring": false,
+   "source": "raceroster",
+   "source_id": "rr-166709",
+   "time": "7:00 AM",
+   "type": "Race",
+   "url": "https://raceroster.com/events/2027/166709/2027-uw-medicine-seattle-marathon-and-half-marathon"
+  },
+  "167286": {
+   "date": "2027-06-26",
+   "desc": "2182 Northwest Sammamish Road, Issaquah, WA 98027 - Mudskipper Events, Powered by Canaqua SportsPowered…",
+   "distances": "",
+   "image": "https://cdn.raceroster.com/event-logo/vap7yy2u53kcuaen._original.jpg",
+   "location": "Issaquah, WA",
+   "name": "Mudskipper SwimRun Lake Sammamish and the Lake Sammamish Open Water Swim",
+   "org": "",
+   "price": "",
+   "recurring": false,
+   "source": "raceroster",
+   "source_id": "rr-167286",
+   "time": "9:00 AM",
+   "type": "Race",
+   "url": "https://raceroster.com/events/2027/167286/mudskipper-swimrun-lake-sammamish-and-the-lake-sammamish-open-water-swim"
   }
  }
 }
