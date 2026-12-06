@@ -429,6 +429,35 @@
    ]
   },
   {
+   "id": "csrd-x-shake-shack-2026-12-08",
+   "name": "CSRD X Shake Shack",
+   "date": "2026-12-08",
+   "time": "7:00 PM",
+   "type": "Brand Event",
+   "distances": "",
+   "distance_tags": [],
+   "location": "2115 Westlake Avenue North, Seattle",
+   "org": "Club Seattle Runners Division",
+   "desc": "We’re linking up with Shake Shack for a run or walk through Downtown/SLU! We’ll have 2-4 mile options. Everyone who joins gets a free drink of choice…",
+   "url": "https://www.heylo.com/event/-P8BXvWgCp2I7zX-a03F",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": false,
+   "schedule": "",
+   "source": "heylo",
+   "image": "https://heylo-s1.b-cdn.net/communities/d1fdc906-b4d4-4ac4-9788-cd7b5df4b691/events/07d7010f-7374-4b2c-9b31-6e2308498108.jpg",
+   "community_id": "d1fdc906-b4d4-4ac4-9788-cd7b5df4b691",
+   "group": "this-week",
+   "group_label": "This week",
+   "group_order": 0,
+   "coords": [
+    47.63854,
+    -122.3414
+   ]
+  },
+  {
    "id": "tuesday-pub-run-2026-12-08",
    "name": "Tuesday Pub Run",
    "date": "2026-12-08",
@@ -10013,38 +10042,6 @@
    "coords": [
     48.00747,
     -121.73049
-   ]
-  },
-  {
-   "id": "super-hyak-marathon-and-half-2027-06-19",
-   "name": "Super Hyak Marathon and Half",
-   "date": "2027-06-19",
-   "time": "7:00 AM",
-   "type": "Race",
-   "distances": "Half Marathon, Marathon",
-   "distance_tags": [
-    "Marathon",
-    "Half"
-   ],
-   "location": "North Bend, WA",
-   "org": "",
-   "desc": "Chasing a Boston Qualifier? 1 in 5 Runners BQ here. Ranked the #22 Fastest Boston Qualifier Course in the United States by FindMyMarathon Designed…",
-   "url": "https://runsignup.com/Race/WA/NorthBend/SuperMarathonHalfMarathon?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
-   "affiliate": true,
-   "affiliate_platform": "RunSignUp",
-   "price": "",
-   "free": false,
-   "recurring": false,
-   "schedule": "",
-   "source": "runsignup",
-   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-221584-1774638239.2105-0.bPXTsF.png",
-   "community_id": "",
-   "group": "2027-06",
-   "group_label": "June 2027",
-   "group_order": 24332,
-   "coords": [
-    47.49578,
-    -121.78489
    ]
   },
   {
