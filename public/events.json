@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-08T00:00:00Z",
- "count": 372,
+ "count": 371,
  "events": [
   {
    "id": "brooks-run-club-2026-12-08",
@@ -629,7 +629,7 @@
    "url": "https://runsignup.com/Race/WA/Seattle/RunForBreastCancer5K10KSEATTLE1212?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
    "affiliate": true,
    "affiliate_platform": "RunSignUp",
-   "price": "$30–$60",
+   "price": "$30–$65",
    "free": false,
    "recurring": false,
    "schedule": "",
@@ -664,7 +664,7 @@
    "url": "https://runsignup.com/Race/WA/Seattle/SunriseMarathon5K10KSEATTLE1212?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
    "affiliate": true,
    "affiliate_platform": "RunSignUp",
-   "price": "$30–$60",
+   "price": "$30–$65",
    "free": false,
    "recurring": false,
    "schedule": "",
@@ -8379,39 +8379,6 @@
    ]
   },
   {
-   "id": "snoqualmie-valley-st-patrick-s-day-run-2027-03-14",
-   "name": "Snoqualmie Valley St. Patrick's Day Run",
-   "date": "2027-03-14",
-   "time": "9:35 AM",
-   "type": "Race",
-   "distances": "5K, 10K, Kids",
-   "distance_tags": [
-    "Kids",
-    "10K",
-    "5K"
-   ],
-   "location": "Snoqualmie, WA",
-   "org": "",
-   "desc": "Join us for the 2nd Annual Snoqualmie Valley St. Patrick’s Day Run! Celebrate St. Patrick’s Day with a festive, family-friendly 5K, 10K and Kids Dash…",
-   "url": "https://runsignup.com/Race/WA/Snoqualmie/SnoqualmieValleyShamrockShuffle?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
-   "affiliate": true,
-   "affiliate_platform": "RunSignUp",
-   "price": "$35–$40",
-   "free": false,
-   "recurring": false,
-   "schedule": "",
-   "source": "runsignup",
-   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-270318-1796683165.0875-0.bRfZwD.jpg",
-   "community_id": "",
-   "group": "2027-03",
-   "group_label": "March 2027",
-   "group_order": 24329,
-   "coords": [
-    47.52895,
-    -121.82709
-   ]
-  },
-  {
    "id": "st-paddy-s-day-lucky-run-5k-10k-13-1-seattle-2027-03-20",
    "name": "St. Paddy's Day Lucky Run 5K/10K/13.1 SEATTLE",
    "date": "2027-03-20",
@@ -9707,7 +9674,7 @@
    "recurring": false,
    "schedule": "",
    "source": "runsignup",
-   "image": "https://d368g9lw5ileu7.cloudfront.net/races/race145048-scaled-logo-0.bMiuQW.png",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-206484-1796749610.592-0.bRgdKQ.jpg",
    "community_id": "",
    "group": "2027-05",
    "group_label": "May 2027",
