@@ -1,123 +1,7 @@
 {
- "generated": "2026-12-10T00:00:00Z",
- "count": 373,
+ "generated": "2026-12-11T00:00:00Z",
+ "count": 371,
  "events": [
-  {
-   "id": "brooks-run-club-2026-12-10",
-   "name": "Brooks Run Club",
-   "date": "2026-12-10",
-   "time": "6:00 PM",
-   "type": "Brand Event",
-   "distances": "3-6 miles",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "Brooks Trailhead, 3400 Stone Way N",
-   "org": "Brooks Running",
-   "desc": "Group runs from Brooks HQ, rotating routes, all paces. 15% off at the Trailhead with a race bib.",
-   "url": "https://www.brooksrunning.com/en_us/brooks-run-club",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Tue & Thu",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0,
-   "coords": [
-    47.6497,
-    -122.3424
-   ]
-  },
-  {
-   "id": "fleet-feet-run-club-2026-12-10",
-   "name": "Fleet Feet Run Club",
-   "date": "2026-12-10",
-   "time": "6:00 PM",
-   "type": "Brand Event",
-   "distances": "3-5 miles",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "Capitol Hill and Ballard stores",
-   "org": "Fleet Feet Seattle",
-   "desc": "Social runs from both stores. Thursday is a pub run ending at a brewery.",
-   "url": "https://www.fleetfeet.com/s/seattle",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Tue & Thu",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0
-  },
-  {
-   "id": "thursday-evening-casual-run-2026-12-10",
-   "name": "Thursday Evening Casual Run",
-   "date": "2026-12-10",
-   "time": "6:30 PM",
-   "type": "Club Run",
-   "distances": "3-5 miles",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "Green Lake",
-   "org": "Seattle Green Lake Running Group",
-   "desc": "The most social run of the week. Takeout dinner by the lake after.",
-   "url": "https://www.meetup.com/seattle-greenlake-running-group",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Thu",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0,
-   "coords": [
-    47.6806,
-    -122.3287
-   ]
-  },
-  {
-   "id": "thursday-brewery-run-2026-12-10",
-   "name": "Thursday Brewery Run",
-   "date": "2026-12-10",
-   "time": "Evening",
-   "type": "Club Run",
-   "distances": "5-10K",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "Rotating breweries in Fremont and Ballard",
-   "org": "Frelard Run Club",
-   "desc": "Social run ending at a brewery. Check Instagram for the week's location.",
-   "url": "",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Thu",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0
-  },
   {
    "id": "friday-lake-union-run-2026-12-11",
    "name": "Friday Lake Union Run",
@@ -1154,9 +1038,9 @@
    "source": "manual",
    "image": "",
    "community_id": "",
-   "group": "next-week",
-   "group_label": "Next week",
-   "group_order": 1
+   "group": "this-week",
+   "group_label": "This week",
+   "group_order": 0
   },
   {
    "id": "holiday-fun-run-2026-12-19",
@@ -2047,6 +1931,31 @@
    "group_order": 1
   },
   {
+   "id": "friday-lake-union-run-2026-12-25",
+   "name": "Friday Lake Union Run",
+   "date": "2026-12-25",
+   "time": "6:00 AM",
+   "type": "Club Run",
+   "distances": "Various",
+   "distance_tags": [],
+   "location": "Lake Union - check Meetup for the exact spot",
+   "org": "Seattle Green Lake Running Group",
+   "desc": "Early Friday miles around Lake Union.",
+   "url": "https://www.meetup.com/seattle-greenlake-running-group",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": true,
+   "schedule": "Every Fri",
+   "source": "manual",
+   "image": "",
+   "community_id": "",
+   "group": "next-week",
+   "group_label": "Next week",
+   "group_order": 1
+  },
+  {
    "id": "alki-beach-run-ongoing",
    "name": "Alki Beach Run",
    "date": null,
@@ -2375,31 +2284,6 @@
     47.6806,
     -122.3287
    ]
-  },
-  {
-   "id": "friday-lake-union-run-2026-12-25",
-   "name": "Friday Lake Union Run",
-   "date": "2026-12-25",
-   "time": "6:00 AM",
-   "type": "Club Run",
-   "distances": "Various",
-   "distance_tags": [],
-   "location": "Lake Union - check Meetup for the exact spot",
-   "org": "Seattle Green Lake Running Group",
-   "desc": "Early Friday miles around Lake Union.",
-   "url": "https://www.meetup.com/seattle-greenlake-running-group",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Fri",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "2026-12",
-   "group_label": "December",
-   "group_order": 24326
   },
   {
    "id": "rise-shine-long-run-2026-12-26",
@@ -3317,6 +3201,35 @@
    "coords": [
     47.60383,
     -122.33006
+   ]
+  },
+  {
+   "id": "2027-src-holiday-race-coupon-2027-01-01",
+   "name": "2027 SRC Holiday Race Coupon",
+   "date": "2027-01-01",
+   "time": "12:00 AM",
+   "type": "Race",
+   "distances": "2027 SRC Holiday Race Coupon",
+   "distance_tags": [],
+   "location": "Snohomish, WA",
+   "org": "",
+   "desc": "2027 SRC Holiday Race Gift Coupon. Give the Gift of Running This Holiday Season! Looking for the perfect gift for the runner in your life? Give them…",
+   "url": "https://runsignup.com/Race/WA/Snohomish/SRCHolidayRaceCoupon?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$60",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-291684-1789086898.9778-0.bQO0YY.jpg",
+   "community_id": "",
+   "group": "2027-01",
+   "group_label": "January 2027",
+   "group_order": 24327,
+   "coords": [
+    48.00747,
+    -121.73049
    ]
   },
   {
@@ -5094,7 +5007,7 @@
    "url": "https://runsignup.com/Race/WA/Seattle/MLKJrFreedomRun5K10KSEATTLE?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
    "affiliate": true,
    "affiliate_platform": "RunSignUp",
-   "price": "$30–$45",
+   "price": "$30–$50",
    "free": false,
    "recurring": false,
    "schedule": "",
@@ -5129,7 +5042,7 @@
    "url": "https://runsignup.com/Race/WA/Seattle/SunriseMarathon5K10KSEATTLE0116?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
    "affiliate": true,
    "affiliate_platform": "RunSignUp",
-   "price": "$30–$45",
+   "price": "$30–$50",
    "free": false,
    "recurring": false,
    "schedule": "",
@@ -7511,6 +7424,31 @@
    "group_order": 24328
   },
   {
+   "id": "friday-lake-union-run-2027-02-05",
+   "name": "Friday Lake Union Run",
+   "date": "2027-02-05",
+   "time": "6:00 AM",
+   "type": "Club Run",
+   "distances": "Various",
+   "distance_tags": [],
+   "location": "Lake Union - check Meetup for the exact spot",
+   "org": "Seattle Green Lake Running Group",
+   "desc": "Early Friday miles around Lake Union.",
+   "url": "https://www.meetup.com/seattle-greenlake-running-group",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": true,
+   "schedule": "Every Fri",
+   "source": "manual",
+   "image": "",
+   "community_id": "",
+   "group": "2027-02",
+   "group_label": "February 2027",
+   "group_order": 24328
+  },
+  {
    "id": "pirate-5k-10k-13-1m-at-everett-wa-06-2027-02-06",
    "name": "Pirate 5K, 10K, & 13.1M at Everett, WA (06)",
    "date": "2027-02-06",
@@ -9503,39 +9441,6 @@
    ]
   },
   {
-   "id": "seattle-ataturk-unity-run-2027-05-16",
-   "name": "Seattle Atatürk Unity Run",
-   "date": "2027-05-16",
-   "time": "9:45 AM",
-   "type": "Race",
-   "distances": "5K, 10K, Kids, Walk",
-   "distance_tags": [
-    "Kids",
-    "10K",
-    "5K"
-   ],
-   "location": "Seattle, WA",
-   "org": "",
-   "desc": "TACAWA proudly presents the first annual Seattle Atatürk Unity Run. Join us for a scenic and inspiring 5K and 10K at Gas Works Park and along the…",
-   "url": "https://runsignup.com/Race/WA/Seattle/SeattleAtaturkUnityRun?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
-   "affiliate": true,
-   "affiliate_platform": "RunSignUp",
-   "price": "$10–$40",
-   "free": false,
-   "recurring": false,
-   "schedule": "",
-   "source": "runsignup",
-   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-276151-1774194479.8685-0.bPWa8V.jpg",
-   "community_id": "",
-   "group": "2027-05",
-   "group_label": "May 2027",
-   "group_order": 24331,
-   "coords": [
-    47.60383,
-    -122.33006
-   ]
-  },
-  {
    "id": "2027-evergreen-half-and-5-mile-2027-05-23",
    "name": "2027 Evergreen Half and 5 Mile",
    "date": "2027-05-23",
@@ -10261,6 +10166,37 @@
    "coords": [
     47.97934,
     -122.2127
+   ]
+  },
+  {
+   "id": "the-edmonds-4th-of-july-5k-2027-07-04",
+   "name": "The Edmonds 4th of July 5K",
+   "date": "2027-07-04",
+   "time": "10:00 AM",
+   "type": "Race",
+   "distances": "1K, 5K",
+   "distance_tags": [
+    "5K"
+   ],
+   "location": "Edmonds, WA",
+   "org": "",
+   "desc": "Whether you're a seasoned runner, a casual jogger, or just looking for a fun, healthy way to start your Independence Day, this event is for you!…",
+   "url": "https://runsignup.com/Race/WA/Edmonds/TheEdmonds4thOfJuly5K?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$10–$35",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-247647-1740079372.0577-0.bNT4em.png",
+   "community_id": "",
+   "group": "2027-07",
+   "group_label": "July 2027",
+   "group_order": 24333,
+   "coords": [
+    47.81057,
+    -122.3775
    ]
   },
   {
