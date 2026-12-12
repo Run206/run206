@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-12T00:00:00Z",
- "count": 375,
+ "count": 376,
  "events": [
   {
    "id": "christmas-rush-2026-12-12",
@@ -1018,6 +1018,35 @@
    "group": "this-week",
    "group_label": "This week",
    "group_order": 0
+  },
+  {
+   "id": "holiday-race-2026-12-18",
+   "name": "Holiday Race",
+   "date": "2026-12-18",
+   "time": "7:00 AM",
+   "type": "Race",
+   "distances": "8 Mile",
+   "distance_tags": [],
+   "location": "Carnation, WA",
+   "org": "",
+   "desc": "Join us for an exciting 8-mile road running timed running event starting and finishing at Tolt-MacDonald Park in Carnation, Wa! DATE: Friday…",
+   "url": "https://runsignup.com/Race/WA/Carnation/HolidayRace?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$100",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "",
+   "community_id": "",
+   "group": "this-week",
+   "group_label": "This week",
+   "group_order": 0,
+   "coords": [
+    47.64751,
+    -121.91294
+   ]
   },
   {
    "id": "holiday-fun-run-2026-12-19",
