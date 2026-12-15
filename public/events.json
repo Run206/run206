@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-15T00:00:00Z",
- "count": 373,
+ "count": 374,
  "events": [
   {
    "id": "brooks-run-club-2026-12-15",
@@ -6098,35 +6098,6 @@
    ]
   },
   {
-   "id": "coffee-lover-run-seattle-2027-01-30",
-   "name": "Coffee Lover Run SEATTLE",
-   "date": "2027-01-30",
-   "time": "7:30 AM",
-   "type": "Race",
-   "distances": "",
-   "distance_tags": [],
-   "location": "Seattle, WA",
-   "org": "",
-   "desc": "Lincoln Park, 8011 Fauntleroy Way Southwest, Seattle, Washington - For all the Coffee Lovers, this run…",
-   "url": "https://raceroster.com/events/2027/139194/coffee-lover-run-seattle",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "",
-   "free": false,
-   "recurring": false,
-   "schedule": "",
-   "source": "raceroster",
-   "image": "https://cdn.raceroster.com/event-logo/e3qq5m7uftk3gxu7._original.png",
-   "community_id": "",
-   "group": "2027-01",
-   "group_label": "January 2027",
-   "group_order": 24327,
-   "coords": [
-    47.60383,
-    -122.33006
-   ]
-  },
-  {
    "id": "coffee-lovers-run-seattle-2027-01-30",
    "name": "Coffee Lovers Run SEATTLE",
    "date": "2027-01-30",
@@ -6145,7 +6116,7 @@
    "url": "https://runsignup.com/Race/WA/Seattle/CoffeeLoverRunSEATTLE?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
    "affiliate": true,
    "affiliate_platform": "RunSignUp",
-   "price": "$30–$45",
+   "price": "$30–$50",
    "free": false,
    "recurring": false,
    "schedule": "",
@@ -6179,7 +6150,7 @@
    "url": "https://runsignup.com/Race/WA/Seattle/RunForDonutSEATTLE?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
    "affiliate": true,
    "affiliate_platform": "RunSignUp",
-   "price": "$30–$45",
+   "price": "$30–$50",
    "free": false,
    "recurring": false,
    "schedule": "",
@@ -7678,6 +7649,38 @@
    ]
   },
   {
+   "id": "2027-woodinville-half-and-10k-2027-02-27",
+   "name": "2027 Woodinville Half and 10K",
+   "date": "2027-02-27",
+   "time": "11:00 AM",
+   "type": "Race",
+   "distances": "10K, Half Marathon",
+   "distance_tags": [
+    "Half",
+    "10K"
+   ],
+   "location": "Woodinville, WA",
+   "org": "",
+   "desc": "Join us on Saturday, February 27th 2027 for the 2nd Annual Woodinville Half and 10K. Participants will enjoy a super flat and fast out and back route…",
+   "url": "https://runsignup.com/Race/WA/Woodinville/WoodinvilleHalfAnd10K?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$50–$60",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-285588-1794423543.4779-0.bQ9lR3.png",
+   "community_id": "",
+   "group": "2027-02",
+   "group_label": "February 2027",
+   "group_order": 24328,
+   "coords": [
+    47.75458,
+    -122.15889
+   ]
+  },
+  {
    "id": "run-for-mental-health-seattle-2027-02-27",
    "name": "Run For Mental Health SEATTLE",
    "date": "2027-02-27",
@@ -7743,38 +7746,6 @@
    "coords": [
     47.60383,
     -122.33006
-   ]
-  },
-  {
-   "id": "2027-woodinville-half-and-10k-2027-02-27",
-   "name": "2027 Woodinville Half and 10K",
-   "date": "2027-02-27",
-   "time": "8:00 AM",
-   "type": "Race",
-   "distances": "10K, Half Marathon",
-   "distance_tags": [
-    "Half",
-    "10K"
-   ],
-   "location": "Woodinville, WA",
-   "org": "",
-   "desc": "Join us on Saturday, February 27th 2027 for the 2nd Annual Woodinville Half and 10K. Participants will enjoy a super flat and fast out and back route…",
-   "url": "https://runsignup.com/Race/WA/Woodinville/WoodinvilleHalfAnd10K?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
-   "affiliate": true,
-   "affiliate_platform": "RunSignUp",
-   "price": "$50–$60",
-   "free": false,
-   "recurring": false,
-   "schedule": "",
-   "source": "runsignup",
-   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-285588-1794423543.4779-0.bQ9lR3.png",
-   "community_id": "",
-   "group": "2027-02",
-   "group_label": "February 2027",
-   "group_order": 24328,
-   "coords": [
-    47.75458,
-    -122.15889
    ]
   },
   {
@@ -9752,7 +9723,7 @@
    "id": "sunrise-marathon-seattle-2027-06-12",
    "name": "Sunrise Marathon SEATTLE",
    "date": "2027-06-12",
-   "time": "7:00 AM",
+   "time": "7:30 AM",
    "type": "Race",
    "distances": "1 Mile, 5K, 10K, Half Marathon",
    "distance_tags": [
@@ -10484,6 +10455,40 @@
    ]
   },
   {
+   "id": "run-together-against-breast-cancer-5k-10k-13-1-seattle-2027-08-07",
+   "name": "Run Together Against Breast Cancer 5K/10K/13.1 SEATTLE",
+   "date": "2027-08-07",
+   "time": "7:30 AM",
+   "type": "Race",
+   "distances": "1 Mile, 5K, 10K, Half Marathon",
+   "distance_tags": [
+    "Half",
+    "10K",
+    "5K",
+    "Mile"
+   ],
+   "location": "Seattle, WA",
+   "org": "",
+   "desc": "Join the Fight: Breast Cancer Run! Together, we can raise awareness and funds to support those affected by breast cancer. Enjoy a spirited day filled…",
+   "url": "https://runsignup.com/Race/WA/Seattle/RunTogetherAgainstBreastCancer5K10KSEATTLE0807?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$30–$45",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-288892-1789477675.7869-0.bQQumR.png",
+   "community_id": "",
+   "group": "2027-08",
+   "group_label": "August 2027",
+   "group_order": 24334,
+   "coords": [
+    47.60383,
+    -122.33006
+   ]
+  },
+  {
    "id": "18th-lake-union-10k-run-walk-2027-08-08",
    "name": "18th Lake Union 10K Run/Walk",
    "date": "2027-08-08",
@@ -11208,6 +11213,38 @@
    "coords": [
     47.60383,
     -122.33006
+   ]
+  },
+  {
+   "id": "12ks-of-christmas-2027-12-12",
+   "name": "12ks of Christmas",
+   "date": "2027-12-12",
+   "time": "9:00 AM",
+   "type": "Race",
+   "distances": "5K, 12K",
+   "distance_tags": [
+    "10K",
+    "5K"
+   ],
+   "location": "Redmond, WA",
+   "org": "",
+   "desc": "Celebrate the Season at the 12Ks of Christmas! Gather your family, friends, coworkers, and running buddies for a festive holiday adventure at Redmond…",
+   "url": "https://runsignup.com/Race/WA/Redmond/12kOfChristmas?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$20–$45",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-292709-1791044572.0573-0.bQWsVC.jpg",
+   "community_id": "",
+   "group": "2027-12",
+   "group_label": "December 2027",
+   "group_order": 24338,
+   "coords": [
+    47.66941,
+    -122.12388
    ]
   }
  ]
