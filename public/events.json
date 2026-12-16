@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-16T00:00:00Z",
- "count": 373,
+ "count": 375,
  "events": [
   {
    "id": "wake-up-wednesday-2026-12-16",
@@ -8215,6 +8215,37 @@
    ]
   },
   {
+   "id": "gnome-5k-trail-run-2027-03-20",
+   "name": "Gnome 5K Trail Run",
+   "date": "2027-03-20",
+   "time": "9:00 AM",
+   "type": "Race",
+   "distances": "5K",
+   "distance_tags": [
+    "5K"
+   ],
+   "location": "Enumclaw, WA",
+   "org": "",
+   "desc": "Explore the natural beauty of the PNW as you navigate winding trails, uneven terrain, and the fun challenges that Mother Nature has to offer. But…",
+   "url": "https://runsignup.com/Race/WA/Enumclaw/Gnome5KTrailRun?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$30",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-300524-1797453582.9723-0.bRiVCo.png",
+   "community_id": "",
+   "group": "2027-03",
+   "group_label": "March 2027",
+   "group_order": 24329,
+   "coords": [
+    47.20478,
+    -121.99164
+   ]
+  },
+  {
    "id": "running-of-the-beavers-2027-03-20",
    "name": "Running of the Beavers",
    "date": "2027-03-20",
@@ -8573,6 +8604,37 @@
    "coords": [
     47.97934,
     -122.2127
+   ]
+  },
+  {
+   "id": "firemind-brewing-5k-2027-04-18",
+   "name": "Firemind Brewing 5K",
+   "date": "2027-04-18",
+   "time": "10:00 AM",
+   "type": "Race",
+   "distances": "5K",
+   "distance_tags": [
+    "5K"
+   ],
+   "location": "Puyallup, WA",
+   "org": "",
+   "desc": "Lace up and raise a glass at the Firemind Brewing 5K on April 18th in Puyallup! Run through the heart of the Puyallup community, then celebrate at…",
+   "url": "https://runsignup.com/Race/WA/Puyallup/FiremindBrewing5K?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$30",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-271078-1767474876.605-0.bPwyA8.png",
+   "community_id": "",
+   "group": "2027-04",
+   "group_label": "April 2027",
+   "group_order": 24330,
+   "coords": [
+    47.1849,
+    -122.29214
    ]
   },
   {
