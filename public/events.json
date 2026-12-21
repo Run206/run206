@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-21T00:00:00Z",
- "count": 374,
+ "count": 375,
  "events": [
   {
    "id": "monday-morning-on-track-2026-12-21",
@@ -11249,6 +11249,38 @@
    "coords": [
     47.66941,
     -122.12388
+   ]
+  },
+  {
+   "id": "sleigh-that-5k-2027-12-19",
+   "name": "Sleigh that 5k",
+   "date": "2027-12-19",
+   "time": "10:00 AM",
+   "type": "Race",
+   "distances": "5K, Kids, Walk",
+   "distance_tags": [
+    "Kids",
+    "5K"
+   ],
+   "location": "Seattle, WA",
+   "org": "",
+   "desc": "Sleigh That 5K Run. Walk. Sleigh. Get ready to SLEIGH your way through the holidays! Join us for the Sleigh That 5K at Green Lake Park! Grab your…",
+   "url": "https://runsignup.com/Race/WA/Seattle/Sleighthat5k?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$34–$39",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-216909-1797872195.681-0.bRkvPd.jpg",
+   "community_id": "",
+   "group": "2027-12",
+   "group_label": "December 2027",
+   "group_order": 24338,
+   "coords": [
+    47.60383,
+    -122.33006
    ]
   }
  ]
