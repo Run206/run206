@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-23T00:00:00Z",
- "count": 376,
+ "count": 377,
  "events": [
   {
    "id": "wake-up-wednesday-2026-12-23",
@@ -9460,6 +9460,38 @@
    "schedule": "",
    "source": "runsignup",
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-286511-1783397169.2024-0.bQthSX.png",
+   "community_id": "",
+   "group": "2027-06",
+   "group_label": "June 2027",
+   "group_order": 24332,
+   "coords": [
+    47.60383,
+    -122.33006
+   ]
+  },
+  {
+   "id": "loop-the-lupe-2027-06-05",
+   "name": "Loop the 'Lupe!",
+   "date": "2027-06-05",
+   "time": "11:00 AM",
+   "type": "Race",
+   "distances": "5K, Kids",
+   "distance_tags": [
+    "Kids",
+    "5K"
+   ],
+   "location": "Seattle, WA",
+   "org": "",
+   "desc": "Loop The ‘Lupe—The ONLY Obstacle Course Race in Seattle City Limits! Elite Wave: Calling all hardcore racers age 16+! Tackle 45 obstacles (9 per…",
+   "url": "https://runsignup.com/Race/WA/Seattle/LoopTheLupe?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$27–$40",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-100639-1798053028.48-0.bRlbYK.png",
    "community_id": "",
    "group": "2027-06",
    "group_label": "June 2027",
