@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-28T00:00:00Z",
- "count": 378,
+ "count": 383,
  "events": [
   {
    "id": "monday-morning-on-track-2026-12-28",
@@ -9457,7 +9457,7 @@
    "distance_tags": [],
    "location": "Tacoma, WA",
    "org": "",
-   "desc": "25 Years Chasing Sasquatch! Who doesn’t love cramming into a vehicle in the wee hours of the morning with running gear, snacks, a slap bracelet to…",
+   "desc": "25 YEARS OF SASQUATCH HIDE & SEEK June 5, 2027 | Mount Rainier → Tacoma Waterfront 50 MILES. ONE VAN. ENDLESS STORIES. Grab your favorite people and…",
    "url": "https://runsignup.com/Race/WA/Tacoma/RainiertoRuston?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
    "affiliate": true,
    "affiliate_platform": "RunSignUp",
@@ -9466,7 +9466,7 @@
    "recurring": false,
    "schedule": "",
    "source": "runsignup",
-   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-221120-1774643960.422-0.bPXUR4.png",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-221120-1798476903.0602-0.bRmPrN.png",
    "community_id": "",
    "group": "2027-06",
    "group_label": "June 2027",
@@ -9893,6 +9893,37 @@
    "coords": [
     47.1849,
     -122.29214
+   ]
+  },
+  {
+   "id": "celebrate-woodinville-summer-glow-run-5k-2027-06-25",
+   "name": "Celebrate Woodinville Summer Glow Run 5k",
+   "date": "2027-06-25",
+   "time": "7:00 PM",
+   "type": "Race",
+   "distances": "5K",
+   "distance_tags": [
+    "5K"
+   ],
+   "location": "Woodinville, WA",
+   "org": "",
+   "desc": "We're back Woodinville! Come Celebrate Woodinville with our annual Summer Glow Run! This fun family-friendly event is hosted at Woodin Creek Village…",
+   "url": "https://runsignup.com/Race/WA/Woodinville/celebratewoodinville?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$35",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/races/race142022-scaled-logo-0.bMiuCU.png",
+   "community_id": "",
+   "group": "2027-06",
+   "group_label": "June 2027",
+   "group_order": 24332,
+   "coords": [
+    47.75458,
+    -122.15889
    ]
   },
   {
@@ -10780,6 +10811,39 @@
    ]
   },
   {
+   "id": "sundae-runday-2027-08-22",
+   "name": "Sundae Runday",
+   "date": "2027-08-22",
+   "time": "9:30 AM",
+   "type": "Race",
+   "distances": "2 Mile, 5K, 10K, Kids",
+   "distance_tags": [
+    "Kids",
+    "10K",
+    "5K"
+   ],
+   "location": "Seattle, WA",
+   "org": "",
+   "desc": "Join us for the 7th annual Sundae Runday, where we combine our love of running with a love for ice cream! Finish your 10K, 5K run, or 2 mile (plus a…",
+   "url": "https://runsignup.com/Race/WA/Seattle/SundaeRunday?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$10–$35",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-81306-1780692147.0407-0.bQiZsZ.jpg",
+   "community_id": "",
+   "group": "2027-08",
+   "group_label": "August 2027",
+   "group_order": 24334,
+   "coords": [
+    47.60383,
+    -122.33006
+   ]
+  },
+  {
    "id": "iron-horse-fest-2027-08-29",
    "name": "Iron Horse Fest",
    "date": "2027-08-29",
@@ -10967,6 +11031,38 @@
    "coords": [
     47.60383,
     -122.33006
+   ]
+  },
+  {
+   "id": "puyallup-valley-half-marathon-and-10k-2027-09-25",
+   "name": "Puyallup Valley Half Marathon and 10K",
+   "date": "2027-09-25",
+   "time": "7:30 AM",
+   "type": "Race",
+   "distances": "10K, Half Marathon",
+   "distance_tags": [
+    "Half",
+    "10K"
+   ],
+   "location": "Puyallup, WA",
+   "org": "",
+   "desc": "New Course. New Challenge. Same Incredible PNW Running Community! Kick off your fall running season with the Puyallup Half Marathon & 10K! We are…",
+   "url": "https://runsignup.com/Race/WA/Puyallup/PuyallupValley?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$40–$50",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-274865-1798479805.762-0.bRmP-9.png",
+   "community_id": "",
+   "group": "2027-09",
+   "group_label": "September 2027",
+   "group_order": 24335,
+   "coords": [
+    47.1849,
+    -122.29214
    ]
   },
   {
@@ -11193,6 +11289,39 @@
    ]
   },
   {
+   "id": "run-scared-2027-10-31",
+   "name": "Run Scared",
+   "date": "2027-10-31",
+   "time": "9:45 AM",
+   "type": "Race",
+   "distances": "2 Mile, 5K, 10K, Kids",
+   "distance_tags": [
+    "Kids",
+    "10K",
+    "5K"
+   ],
+   "location": "Seattle, WA",
+   "org": "",
+   "desc": "Earn your candy at the 19th annual Run Scared, benefiting Blood Cancer United (formerly The Leukemia and Lymphoma Society) Choose from 10K, 5K or 2…",
+   "url": "https://runsignup.com/Race/WA/Seattle/RunScared?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$25–$35",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-65232-1782343223.7538-0.bQpgy3.jpg",
+   "community_id": "",
+   "group": "2027-10",
+   "group_label": "October 2027",
+   "group_order": 24336,
+   "coords": [
+    47.60383,
+    -122.33006
+   ]
+  },
+  {
    "id": "run-the-bay-2027-11-14",
    "name": "Run the Bay",
    "date": "2027-11-14",
@@ -11223,6 +11352,37 @@
    "coords": [
     47.22582,
     -122.53713
+   ]
+  },
+  {
+   "id": "celebrate-veterans-5k-2027-11-14",
+   "name": "Celebrate Veterans 5K",
+   "date": "2027-11-14",
+   "time": "9:00 AM",
+   "type": "Race",
+   "distances": "5K",
+   "distance_tags": [
+    "5K"
+   ],
+   "location": "Tacoma, WA",
+   "org": "",
+   "desc": "Come join us as we celebrate and honor the brave men and women who have served our country! Run or walk along the beautiful Pipeline Trail while…",
+   "url": "https://runsignup.com/Race/WA/Tacoma/CelebrateVeterans5K?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$30",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-260662-1791328757.7189-0.bQXyh1.png",
+   "community_id": "",
+   "group": "2027-11",
+   "group_label": "November 2027",
+   "group_order": 24337,
+   "coords": [
+    47.2455,
+    -122.43833
    ]
   },
   {
