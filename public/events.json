@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-29T00:00:00Z",
- "count": 384,
+ "count": 391,
  "events": [
   {
    "id": "brooks-run-club-2026-12-29",
@@ -4479,6 +4479,35 @@
    ]
   },
   {
+   "id": "westside-mtb-swan-creek-2027-01-31",
+   "name": "Westside MTB Swan Creek",
+   "date": "2027-01-31",
+   "time": "10:15 AM",
+   "type": "Race",
+   "distances": "Cat 1 Expert Open, Cat 1 Expert 40+",
+   "distance_tags": [],
+   "location": "Tacoma, WA",
+   "org": "",
+   "desc": "Singlespeed Bikes with only one gear. Clydesdale/Athena Men over 210 lbs (95 kg), women over 160 lbs (73 kg). For more information, visit…",
+   "url": "https://runsignup.com/Race/WA/Tacoma/WSMTBSwanCreek?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$23–$38",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/races/race52969-logo-0.bLzsYX.png",
+   "community_id": "",
+   "group": "2027-01",
+   "group_label": "January 2027",
+   "group_order": 24327,
+   "coords": [
+    47.2455,
+    -122.43833
+   ]
+  },
+  {
    "id": "monday-morning-on-track-2027-02-01",
    "name": "Monday Morning On Track",
    "date": "2027-02-01",
@@ -5263,6 +5292,35 @@
    "coords": [
     47.6806,
     -122.3287
+   ]
+  },
+  {
+   "id": "westside-mtb-soaring-eagle-2027-02-07",
+   "name": "Westside MTB Soaring Eagle",
+   "date": "2027-02-07",
+   "time": "10:15 AM",
+   "type": "Race",
+   "distances": "Cat 1 Expert Open, Cat 1 Expert 40+",
+   "distance_tags": [],
+   "location": "Sammamish, WA",
+   "org": "",
+   "desc": "Singlespeed Bikes with only one gear. Clydesdale/Athena Men over 210 lbs (95 kg), women over 160 lbs (73 kg). For more information, visit…",
+   "url": "https://runsignup.com/Race/WA/Sammamish/WSMTBSoaringEagle?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$23–$38",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/races/race52968-logo-0.bLzsYC.png",
+   "community_id": "",
+   "group": "2027-02",
+   "group_label": "February 2027",
+   "group_order": 24328,
+   "coords": [
+    47.60176,
+    -122.04168
    ]
   },
   {
@@ -7035,6 +7093,35 @@
    ]
   },
   {
+   "id": "westside-mtb-lord-hill-2027-02-21",
+   "name": "Westside MTB Lord Hill",
+   "date": "2027-02-21",
+   "time": "10:15 AM",
+   "type": "Race",
+   "distances": "Cat 1 Expert Open, Cat 1 Expert 40+",
+   "distance_tags": [],
+   "location": "Snohomish, WA",
+   "org": "",
+   "desc": "Singlespeed Bikes with only one gear. Clydesdale/Athena Men over 210 lbs (95 kg), women over 160 lbs (73 kg). For more information, visit…",
+   "url": "https://runsignup.com/Race/WA/Snohomish/WSMTBLordHill1?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$23–$38",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/races/race52967-logo-0.bLzsYm.png",
+   "community_id": "",
+   "group": "2027-02",
+   "group_label": "February 2027",
+   "group_order": 24328,
+   "coords": [
+    48.00747,
+    -121.73049
+   ]
+  },
+  {
    "id": "monday-morning-on-track-2027-02-22",
    "name": "Monday Morning On Track",
    "date": "2027-02-22",
@@ -7654,6 +7741,35 @@
    ]
   },
   {
+   "id": "westside-mtb-tba-2027-03-07",
+   "name": "Westside MTB TBA",
+   "date": "2027-03-07",
+   "time": "10:15 AM",
+   "type": "Race",
+   "distances": "Cat 1 Expert Open, Cat 1 Expert 40+",
+   "distance_tags": [],
+   "location": "Tacoma, WA",
+   "org": "",
+   "desc": "Singlespeed Bikes with only one gear. Clydesdale/Athena Men over 210 lbs (95 kg), women over 160 lbs (73 kg). For more information, visit…",
+   "url": "https://runsignup.com/Race/WA/Tacoma/WSMTBDashPoint?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$23–$38",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/races/race52967-logo-0.bLzsYm.png",
+   "community_id": "",
+   "group": "2027-03",
+   "group_label": "March 2027",
+   "group_order": 24329,
+   "coords": [
+    47.2455,
+    -122.43833
+   ]
+  },
+  {
    "id": "celebrate-women-5k-10k-2027-03-07",
    "name": "Celebrate Women 5K & 10K",
    "date": "2027-03-07",
@@ -8075,6 +8191,35 @@
    ]
   },
   {
+   "id": "westside-mtb-360-2027-03-21",
+   "name": "Westside MTB 360",
+   "date": "2027-03-21",
+   "time": "10:15 AM",
+   "type": "Race",
+   "distances": "Cat 1 Expert Open, Cat 1 Expert 40+",
+   "distance_tags": [],
+   "location": "Gig Harbor, WA",
+   "org": "",
+   "desc": "Singlespeed Bikes with only one gear. Clydesdale/Athena Men over 210 lbs (95 kg), women over 160 lbs (73 kg). For more information, visit…",
+   "url": "https://runsignup.com/Race/WA/GigHarbor/WSMTB360Park?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$23–$38",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/races/race52945-logo-0.bLzsXy.png",
+   "community_id": "",
+   "group": "2027-03",
+   "group_label": "March 2027",
+   "group_order": 24329,
+   "coords": [
+    47.32597,
+    -122.58787
+   ]
+  },
+  {
    "id": "always-hope-easter-run-seattle-2027-03-27",
    "name": "Always Hope Easter Run SEATTLE",
    "date": "2027-03-27",
@@ -8237,6 +8382,35 @@
    "coords": [
     47.97934,
     -122.2127
+   ]
+  },
+  {
+   "id": "westside-mtb-henry-s-ridge-2027-04-04",
+   "name": "Westside MTB Henry's Ridge",
+   "date": "2027-04-04",
+   "time": "10:15 AM",
+   "type": "Race",
+   "distances": "Cat 1 Expert Open, Cat 1 Expert 40+",
+   "distance_tags": [],
+   "location": "Maple Valley, WA",
+   "org": "",
+   "desc": "Singlespeed Bikes with only one gear. Clydesdale/Athena Men over 210 lbs (95 kg), women over 160 lbs (73 kg). For more information, visit…",
+   "url": "https://runsignup.com/Race/WA/MapleValley/WSMTBHenrysRidge?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$23–$38",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/races/race52965-logo-0.bLzsXO.png",
+   "community_id": "",
+   "group": "2027-04",
+   "group_label": "April 2027",
+   "group_order": 24330,
+   "coords": [
+    47.36642,
+    -122.04371
    ]
   },
   {
@@ -9977,6 +10151,38 @@
    ]
   },
   {
+   "id": "2027-penmet-crush-the-cushman-5k-1-mile-kids-dash-2027-06-26",
+   "name": "2027 PenMet Crush The Cushman 5K, 1-Mile & Kids Dash",
+   "date": "2027-06-26",
+   "time": "5:00 PM",
+   "type": "Race",
+   "distances": "5K, Kids, Walk",
+   "distance_tags": [
+    "Kids",
+    "5K"
+   ],
+   "location": "Gig Harbor, WA",
+   "org": "",
+   "desc": "Come join friends and neighbors for the 1st PenMet Parks Crush The Cushman Kids Dash, 1-Mile Run-Walk, and 5K Run-Walk. This fun event will be held…",
+   "url": "https://runsignup.com/Race/WA/GigHarbor/PenMetCrushTheCushman5KMileKidsDash?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$25–$35",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-280504-1777434946.2777-0.bP8yfc.png",
+   "community_id": "",
+   "group": "2027-06",
+   "group_label": "June 2027",
+   "group_order": 24332,
+   "coords": [
+    47.32597,
+    -122.58787
+   ]
+  },
+  {
    "id": "black-diamond-triathlon-2027-06-26",
    "name": "Black Diamond Triathlon",
    "date": "2027-06-26",
@@ -11225,7 +11431,7 @@
    "url": "https://runsignup.com/Race/WA/Seattle/RunningScared5K13KSeattle?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
    "affiliate": true,
    "affiliate_platform": "RunSignUp",
-   "price": "$20–$50",
+   "price": "$25–$50",
    "free": false,
    "recurring": false,
    "schedule": "",
