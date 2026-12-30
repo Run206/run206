@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-30T00:00:00Z",
- "count": 390,
+ "count": 393,
  "events": [
   {
    "id": "wake-up-wednesday-2026-12-30",
@@ -9489,6 +9489,38 @@
    ]
   },
   {
+   "id": "run-or-wine-5k-series-may-2027-2027-05-30",
+   "name": "Run or Wine 5K Series - May 2027",
+   "date": "2027-05-30",
+   "time": "12:00 PM",
+   "type": "Race",
+   "distances": "5K, 10K, Walk",
+   "distance_tags": [
+    "10K",
+    "5K"
+   ],
+   "location": "Woodinville, WA",
+   "org": "",
+   "desc": "Whether you’re racing for a personal best or strolling for the wine, this event is for you! Join us for the Run or Wine 5K & 10K, a fun and scenic…",
+   "url": "https://runsignup.com/Race/WA/Woodinville/runorwinemay2024?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$38–$61",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/races/race153941-scaled-logo-0.bMiu4O.png",
+   "community_id": "",
+   "group": "2027-05",
+   "group_label": "May 2027",
+   "group_order": 24331,
+   "coords": [
+    47.75458,
+    -122.15889
+   ]
+  },
+  {
    "id": "7-hills-of-kirkland-charity-bicycle-ride-2027-2027-05-31",
    "name": "7 Hills of Kirkland Charity Bicycle Ride 2027",
    "date": "2027-05-31",
@@ -9625,7 +9657,7 @@
    "url": "https://runsignup.com/Race/WA/Tacoma/RainiertoRuston?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
    "affiliate": true,
    "affiliate_platform": "RunSignUp",
-   "price": "$85",
+   "price": "$88",
    "free": false,
    "recurring": false,
    "schedule": "",
@@ -11262,6 +11294,38 @@
    ]
   },
   {
+   "id": "run-or-wine-5k-10k-september-2027-2027-09-26",
+   "name": "Run or Wine 5k & 10k - September 2027",
+   "date": "2027-09-26",
+   "time": "12:00 PM",
+   "type": "Race",
+   "distances": "5K, 10K, Walk",
+   "distance_tags": [
+    "10K",
+    "5K"
+   ],
+   "location": "Woodinville, WA",
+   "org": "",
+   "desc": "Run. Walk. Sip. Join us in Woodinville for the Run or Wine 5K & 10K—where a great run ends with an even better reward! Choose the 5K or 10K, run or…",
+   "url": "https://runsignup.com/Race/WA/Woodinville/RunorWine5KSeriesSeptember2024?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$38–$61",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/races/race160963-scaled-logo-0.bMiv5T.png",
+   "community_id": "",
+   "group": "2027-09",
+   "group_label": "September 2027",
+   "group_order": 24335,
+   "coords": [
+    47.75458,
+    -122.15889
+   ]
+  },
+  {
    "id": "run-for-the-gnomes-half-marathon-5k-2027-10-02",
    "name": "Run for the Gnomes Half Marathon & 5K",
    "date": "2027-10-02",
@@ -11611,6 +11675,38 @@
    "coords": [
     47.67654,
     -122.20708
+   ]
+  },
+  {
+   "id": "gobble-gobble-5k-10k-2027-11-25",
+   "name": "Gobble Gobble 5K & 10K",
+   "date": "2027-11-25",
+   "time": "8:40 AM",
+   "type": "Race",
+   "distances": "5K, 10K",
+   "distance_tags": [
+    "10K",
+    "5K"
+   ],
+   "location": "Puyallup, WA",
+   "org": "",
+   "desc": "Kick-start your Thanksgiving morning with Puyallup’s very own Gobble Gobble 5K & 10K! Gather your family and friends, lace up your running shoes, and…",
+   "url": "https://runsignup.com/Race/WA/Puyallup/GobbleGobble5K10K?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$35–$40",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-283253-1791327607.5341-0.bQXx13.png",
+   "community_id": "",
+   "group": "2027-11",
+   "group_label": "November 2027",
+   "group_order": 24337,
+   "coords": [
+    47.1849,
+    -122.29214
    ]
   },
   {
