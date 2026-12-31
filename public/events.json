@@ -1,183 +1,7 @@
 {
- "generated": "2026-12-30T00:00:00Z",
- "count": 393,
+ "generated": "2026-12-31T00:00:00Z",
+ "count": 396,
  "events": [
-  {
-   "id": "wake-up-wednesday-2026-12-30",
-   "name": "Wake Up Wednesday",
-   "date": "2026-12-30",
-   "time": "5:30 AM",
-   "type": "Club Run",
-   "distances": "3-6 miles",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "Starbucks Green Lake",
-   "org": "Seattle Green Lake Running Group",
-   "desc": "Lake loops, off-lake routes, or a tempo option.",
-   "url": "https://www.meetup.com/seattle-greenlake-running-group",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Wed",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0,
-   "coords": [
-    47.6806,
-    -122.3287
-   ]
-  },
-  {
-   "id": "wednesday-night-run-2026-12-30",
-   "name": "Wednesday Night Run",
-   "date": "2026-12-30",
-   "time": "5:30 PM",
-   "type": "Club Run",
-   "distances": "~4 miles, hilly",
-   "distance_tags": [],
-   "location": "Brooks Trailhead, 3400 Stone Way N",
-   "org": "Seattle Green Lake Running Group",
-   "desc": "Scenic hilly routes through Fremont, year-round. Fremont Brewing after.",
-   "url": "https://www.meetup.com/seattle-greenlake-running-group",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Wed",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0,
-   "coords": [
-    47.6497,
-    -122.3424
-   ]
-  },
-  {
-   "id": "wednesday-group-run-2026-12-30",
-   "name": "Wednesday Group Run",
-   "date": "2026-12-30",
-   "time": "6:00 PM",
-   "type": "Club Run",
-   "distances": "Various",
-   "distance_tags": [],
-   "location": "38843 SE Newton St, Snoqualmie",
-   "org": "Snoqualmie Running Company",
-   "desc": "Group run from a woman-owned trail and road shop. Members get 10% off.",
-   "url": "https://www.snoqualmierunning.com",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Wed",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0,
-   "coords": [
-    47.52527,
-    -121.82246
-   ]
-  },
-  {
-   "id": "midweek-group-run-2026-12-30",
-   "name": "Midweek Group Run",
-   "date": "2026-12-30",
-   "time": "6:15 PM",
-   "type": "Club Run",
-   "distances": "3-6 miles",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "West Seattle Runner store",
-   "org": "West Seattle Runner",
-   "desc": "Midweek community run from the shop.",
-   "url": "https://www.westseattlerunner.com/events",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Wed",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0
-  },
-  {
-   "id": "wednesday-trail-run-2026-12-30",
-   "name": "Wednesday Trail Run",
-   "date": "2026-12-30",
-   "time": "6:30 PM",
-   "type": "Club Run",
-   "distances": "~1 hour on trail",
-   "distance_tags": [],
-   "location": "Seven Hills Running Shop, Magnolia",
-   "org": "Seattle Running Club",
-   "desc": "Discovery Park trail run. All abilities welcome.",
-   "url": "https://www.seattlerunningclub.org",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Wed",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0,
-   "coords": [
-    47.66046,
-    -122.39799
-   ]
-  },
-  {
-   "id": "wednesday-track-2026-12-30",
-   "name": "Wednesday Track",
-   "date": "2026-12-30",
-   "time": "Evening",
-   "type": "Club Run",
-   "distances": "Track workout",
-   "distance_tags": [
-    "Track"
-   ],
-   "location": "Cleveland High School track, 13th & Lucile",
-   "org": "Rainier Beach Running Club",
-   "desc": "Weekly track workouts, different each week. South Seattle community.",
-   "url": "https://rbrunclub.wordpress.com",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Wed",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0,
-   "coords": [
-    47.5478,
-    -122.3125
-   ]
-  },
   {
    "id": "brooks-run-club-2026-12-31",
    "name": "Brooks Run Club",
@@ -1166,9 +990,9 @@
    "source": "manual",
    "image": "",
    "community_id": "",
-   "group": "next-week",
-   "group_label": "Next week",
-   "group_order": 1,
+   "group": "this-week",
+   "group_label": "This week",
+   "group_order": 0,
    "coords": [
     47.6497,
     -122.3424
@@ -1197,9 +1021,9 @@
    "source": "manual",
    "image": "",
    "community_id": "",
-   "group": "next-week",
-   "group_label": "Next week",
-   "group_order": 1
+   "group": "this-week",
+   "group_label": "This week",
+   "group_order": 0
   },
   {
    "id": "thursday-evening-casual-run-2027-01-07",
@@ -1224,9 +1048,9 @@
    "source": "manual",
    "image": "",
    "community_id": "",
-   "group": "next-week",
-   "group_label": "Next week",
-   "group_order": 1,
+   "group": "this-week",
+   "group_label": "This week",
+   "group_order": 0,
    "coords": [
     47.6806,
     -122.3287
@@ -1255,9 +1079,9 @@
    "source": "manual",
    "image": "",
    "community_id": "",
-   "group": "next-week",
-   "group_label": "Next week",
-   "group_order": 1
+   "group": "this-week",
+   "group_label": "This week",
+   "group_order": 0
   },
   {
    "id": "friday-lake-union-run-2027-01-08",
@@ -1985,6 +1809,122 @@
    ]
   },
   {
+   "id": "brooks-run-club-2027-01-14",
+   "name": "Brooks Run Club",
+   "date": "2027-01-14",
+   "time": "6:00 PM",
+   "type": "Brand Event",
+   "distances": "3-6 miles",
+   "distance_tags": [
+    "10K"
+   ],
+   "location": "Brooks Trailhead, 3400 Stone Way N",
+   "org": "Brooks Running",
+   "desc": "Group runs from Brooks HQ, rotating routes, all paces. 15% off at the Trailhead with a race bib.",
+   "url": "https://www.brooksrunning.com/en_us/brooks-run-club",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": true,
+   "schedule": "Every Tue & Thu",
+   "source": "manual",
+   "image": "",
+   "community_id": "",
+   "group": "next-week",
+   "group_label": "Next week",
+   "group_order": 1,
+   "coords": [
+    47.6497,
+    -122.3424
+   ]
+  },
+  {
+   "id": "fleet-feet-run-club-2027-01-14",
+   "name": "Fleet Feet Run Club",
+   "date": "2027-01-14",
+   "time": "6:00 PM",
+   "type": "Brand Event",
+   "distances": "3-5 miles",
+   "distance_tags": [
+    "10K"
+   ],
+   "location": "Capitol Hill and Ballard stores",
+   "org": "Fleet Feet Seattle",
+   "desc": "Social runs from both stores. Thursday is a pub run ending at a brewery.",
+   "url": "https://www.fleetfeet.com/s/seattle",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": true,
+   "schedule": "Every Tue & Thu",
+   "source": "manual",
+   "image": "",
+   "community_id": "",
+   "group": "next-week",
+   "group_label": "Next week",
+   "group_order": 1
+  },
+  {
+   "id": "thursday-evening-casual-run-2027-01-14",
+   "name": "Thursday Evening Casual Run",
+   "date": "2027-01-14",
+   "time": "6:30 PM",
+   "type": "Club Run",
+   "distances": "3-5 miles",
+   "distance_tags": [
+    "10K"
+   ],
+   "location": "Green Lake",
+   "org": "Seattle Green Lake Running Group",
+   "desc": "The most social run of the week. Takeout dinner by the lake after.",
+   "url": "https://www.meetup.com/seattle-greenlake-running-group",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": true,
+   "schedule": "Every Thu",
+   "source": "manual",
+   "image": "",
+   "community_id": "",
+   "group": "next-week",
+   "group_label": "Next week",
+   "group_order": 1,
+   "coords": [
+    47.6806,
+    -122.3287
+   ]
+  },
+  {
+   "id": "thursday-brewery-run-2027-01-14",
+   "name": "Thursday Brewery Run",
+   "date": "2027-01-14",
+   "time": "Evening",
+   "type": "Club Run",
+   "distances": "5-10K",
+   "distance_tags": [
+    "10K"
+   ],
+   "location": "Rotating breweries in Fremont and Ballard",
+   "org": "Frelard Run Club",
+   "desc": "Social run ending at a brewery. Check Instagram for the week's location.",
+   "url": "",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": true,
+   "schedule": "Every Thu",
+   "source": "manual",
+   "image": "",
+   "community_id": "",
+   "group": "next-week",
+   "group_label": "Next week",
+   "group_order": 1
+  },
+  {
    "id": "alki-beach-run-ongoing",
    "name": "Alki Beach Run",
    "date": null,
@@ -2313,122 +2253,6 @@
     47.6806,
     -122.3287
    ]
-  },
-  {
-   "id": "brooks-run-club-2027-01-14",
-   "name": "Brooks Run Club",
-   "date": "2027-01-14",
-   "time": "6:00 PM",
-   "type": "Brand Event",
-   "distances": "3-6 miles",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "Brooks Trailhead, 3400 Stone Way N",
-   "org": "Brooks Running",
-   "desc": "Group runs from Brooks HQ, rotating routes, all paces. 15% off at the Trailhead with a race bib.",
-   "url": "https://www.brooksrunning.com/en_us/brooks-run-club",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Tue & Thu",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "2027-01",
-   "group_label": "January 2027",
-   "group_order": 24327,
-   "coords": [
-    47.6497,
-    -122.3424
-   ]
-  },
-  {
-   "id": "fleet-feet-run-club-2027-01-14",
-   "name": "Fleet Feet Run Club",
-   "date": "2027-01-14",
-   "time": "6:00 PM",
-   "type": "Brand Event",
-   "distances": "3-5 miles",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "Capitol Hill and Ballard stores",
-   "org": "Fleet Feet Seattle",
-   "desc": "Social runs from both stores. Thursday is a pub run ending at a brewery.",
-   "url": "https://www.fleetfeet.com/s/seattle",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Tue & Thu",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "2027-01",
-   "group_label": "January 2027",
-   "group_order": 24327
-  },
-  {
-   "id": "thursday-evening-casual-run-2027-01-14",
-   "name": "Thursday Evening Casual Run",
-   "date": "2027-01-14",
-   "time": "6:30 PM",
-   "type": "Club Run",
-   "distances": "3-5 miles",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "Green Lake",
-   "org": "Seattle Green Lake Running Group",
-   "desc": "The most social run of the week. Takeout dinner by the lake after.",
-   "url": "https://www.meetup.com/seattle-greenlake-running-group",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Thu",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "2027-01",
-   "group_label": "January 2027",
-   "group_order": 24327,
-   "coords": [
-    47.6806,
-    -122.3287
-   ]
-  },
-  {
-   "id": "thursday-brewery-run-2027-01-14",
-   "name": "Thursday Brewery Run",
-   "date": "2027-01-14",
-   "time": "Evening",
-   "type": "Club Run",
-   "distances": "5-10K",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "Rotating breweries in Fremont and Ballard",
-   "org": "Frelard Run Club",
-   "desc": "Social run ending at a brewery. Check Instagram for the week's location.",
-   "url": "",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Thu",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "2027-01",
-   "group_label": "January 2027",
-   "group_order": 24327
   },
   {
    "id": "friday-lake-union-run-2027-01-15",
@@ -7416,6 +7240,122 @@
    ]
   },
   {
+   "id": "brooks-run-club-2027-02-25",
+   "name": "Brooks Run Club",
+   "date": "2027-02-25",
+   "time": "6:00 PM",
+   "type": "Brand Event",
+   "distances": "3-6 miles",
+   "distance_tags": [
+    "10K"
+   ],
+   "location": "Brooks Trailhead, 3400 Stone Way N",
+   "org": "Brooks Running",
+   "desc": "Group runs from Brooks HQ, rotating routes, all paces. 15% off at the Trailhead with a race bib.",
+   "url": "https://www.brooksrunning.com/en_us/brooks-run-club",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": true,
+   "schedule": "Every Tue & Thu",
+   "source": "manual",
+   "image": "",
+   "community_id": "",
+   "group": "2027-02",
+   "group_label": "February 2027",
+   "group_order": 24328,
+   "coords": [
+    47.6497,
+    -122.3424
+   ]
+  },
+  {
+   "id": "fleet-feet-run-club-2027-02-25",
+   "name": "Fleet Feet Run Club",
+   "date": "2027-02-25",
+   "time": "6:00 PM",
+   "type": "Brand Event",
+   "distances": "3-5 miles",
+   "distance_tags": [
+    "10K"
+   ],
+   "location": "Capitol Hill and Ballard stores",
+   "org": "Fleet Feet Seattle",
+   "desc": "Social runs from both stores. Thursday is a pub run ending at a brewery.",
+   "url": "https://www.fleetfeet.com/s/seattle",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": true,
+   "schedule": "Every Tue & Thu",
+   "source": "manual",
+   "image": "",
+   "community_id": "",
+   "group": "2027-02",
+   "group_label": "February 2027",
+   "group_order": 24328
+  },
+  {
+   "id": "thursday-evening-casual-run-2027-02-25",
+   "name": "Thursday Evening Casual Run",
+   "date": "2027-02-25",
+   "time": "6:30 PM",
+   "type": "Club Run",
+   "distances": "3-5 miles",
+   "distance_tags": [
+    "10K"
+   ],
+   "location": "Green Lake",
+   "org": "Seattle Green Lake Running Group",
+   "desc": "The most social run of the week. Takeout dinner by the lake after.",
+   "url": "https://www.meetup.com/seattle-greenlake-running-group",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": true,
+   "schedule": "Every Thu",
+   "source": "manual",
+   "image": "",
+   "community_id": "",
+   "group": "2027-02",
+   "group_label": "February 2027",
+   "group_order": 24328,
+   "coords": [
+    47.6806,
+    -122.3287
+   ]
+  },
+  {
+   "id": "thursday-brewery-run-2027-02-25",
+   "name": "Thursday Brewery Run",
+   "date": "2027-02-25",
+   "time": "Evening",
+   "type": "Club Run",
+   "distances": "5-10K",
+   "distance_tags": [
+    "10K"
+   ],
+   "location": "Rotating breweries in Fremont and Ballard",
+   "org": "Frelard Run Club",
+   "desc": "Social run ending at a brewery. Check Instagram for the week's location.",
+   "url": "",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": true,
+   "schedule": "Every Thu",
+   "source": "manual",
+   "image": "",
+   "community_id": "",
+   "group": "2027-02",
+   "group_label": "February 2027",
+   "group_order": 24328
+  },
+  {
    "id": "winter-fun-run-2027-02-27",
    "name": "Winter Fun Run",
    "date": "2027-02-27",
@@ -7565,7 +7505,7 @@
    "url": "https://runsignup.com/Race/WA/Woodinville/Runorwinefebruary2024?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
    "affiliate": true,
    "affiliate_platform": "RunSignUp",
-   "price": "$44–$64",
+   "price": "$47–$67",
    "free": false,
    "recurring": false,
    "schedule": "",
@@ -8744,6 +8684,38 @@
    ]
   },
   {
+   "id": "rainier-run-5k-2027-04-24",
+   "name": "Rainier Run 5K",
+   "date": "2027-04-24",
+   "time": "9:30 AM",
+   "type": "Race",
+   "distances": "5K, Kids",
+   "distance_tags": [
+    "Kids",
+    "5K"
+   ],
+   "location": "Enumclaw, WA",
+   "org": "",
+   "desc": "Check-In / Registration starts at 8:00 AM, race is at 9:30. 5k Run or Walk- PLUS:KIDDIE DASH + WELLNESS FAIR + FOOD+ COFFEE KIDS ACTIVITIES +…",
+   "url": "https://runsignup.com/Race/WA/Enumclaw/RainierRun?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$39–$49",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-245879-1737088917.9657-0.bNID-v.png",
+   "community_id": "",
+   "group": "2027-04",
+   "group_label": "April 2027",
+   "group_order": 24330,
+   "coords": [
+    47.20478,
+    -121.99164
+   ]
+  },
+  {
    "id": "earth-day-run-2027-04-25",
    "name": "Earth Day Run",
    "date": "2027-04-25",
@@ -9505,7 +9477,7 @@
    "url": "https://runsignup.com/Race/WA/Woodinville/runorwinemay2024?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
    "affiliate": true,
    "affiliate_platform": "RunSignUp",
-   "price": "$38–$61",
+   "price": "$47–$67",
    "free": false,
    "recurring": false,
    "schedule": "",
@@ -9959,6 +9931,37 @@
    "coords": [
     47.60383,
     -122.33006
+   ]
+  },
+  {
+   "id": "ten-trails-active-club-5k-summer-series-2027-06-16",
+   "name": "Ten Trails Active Club 5k Summer Series",
+   "date": "2027-06-16",
+   "time": "6:30 PM",
+   "type": "Race",
+   "distances": "5K",
+   "distance_tags": [
+    "5K"
+   ],
+   "location": "Black Diamond, WA",
+   "org": "",
+   "desc": "Join the Club! It's officially race season! And the Ten Trails Active Club is back at it with our 4th annual 5k Summer Series! Having a baby girl…",
+   "url": "https://runsignup.com/Race/WA/BlackDiamond/TenTrailsActiveClub5kSummerSeries2026?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "Free",
+   "free": true,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-274302-1770764531.6166-0.bPI7JZ.jpg",
+   "community_id": "",
+   "group": "2027-06",
+   "group_label": "June 2027",
+   "group_order": 24332,
+   "coords": [
+    47.30831,
+    -122.00376
    ]
   },
   {
@@ -11262,8 +11265,8 @@
    ]
   },
   {
-   "id": "puyallup-valley-half-marathon-and-10k-2027-09-25",
-   "name": "Puyallup Valley Half Marathon and 10K",
+   "id": "puyallup-half-marathon-and-10k-2027-09-25",
+   "name": "Puyallup Half Marathon and 10K",
    "date": "2027-09-25",
    "time": "7:30 AM",
    "type": "Race",
@@ -11310,7 +11313,7 @@
    "url": "https://runsignup.com/Race/WA/Woodinville/RunorWine5KSeriesSeptember2024?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
    "affiliate": true,
    "affiliate_platform": "RunSignUp",
-   "price": "$38–$61",
+   "price": "$47–$67",
    "free": false,
    "recurring": false,
    "schedule": "",
@@ -11549,6 +11552,38 @@
    ]
   },
   {
+   "id": "haunted-hustle-5k-10k-2027-10-31",
+   "name": "Haunted Hustle 5K & 10K",
+   "date": "2027-10-31",
+   "time": "9:00 AM",
+   "type": "Race",
+   "distances": "5K, 10K",
+   "distance_tags": [
+    "10K",
+    "5K"
+   ],
+   "location": "Puyallup, WA",
+   "org": "",
+   "desc": "Haunted Hustle 5K & 10K Costumes on. Spirits high. Let’s get haunted! We’re back from the beyond! Join us for Puyallup’s spooktacular Halloween…",
+   "url": "https://runsignup.com/Race/WA/Puyallup/HauntedHustle5K10K?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$35–$40",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-275497-1798666998.5233-0.bRnxR2.png",
+   "community_id": "",
+   "group": "2027-10",
+   "group_label": "October 2027",
+   "group_order": 24336,
+   "coords": [
+    47.1849,
+    -122.29214
+   ]
+  },
+  {
    "id": "run-scared-2027-10-31",
    "name": "Run Scared",
    "date": "2027-10-31",
@@ -11775,6 +11810,37 @@
    ]
   },
   {
+   "id": "holiday-grinch-5k-2027-12-05",
+   "name": "Holiday Grinch 5K",
+   "date": "2027-12-05",
+   "time": "9:30 AM",
+   "type": "Race",
+   "distances": "5K",
+   "distance_tags": [
+    "5K"
+   ],
+   "location": "Puyallup, WA",
+   "org": "",
+   "desc": "Grinch Out Puyallup 5K Sunday, December 7th Get ready to Grinch Out the City of Puyallup! Join us for a festive, fun-filled holiday 5K Run/Walk as we…",
+   "url": "https://runsignup.com/Race/WA/Puyallup/HolidayGrinch5K?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$35",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-275599-1791328857.0695-0.bQXyjz.png",
+   "community_id": "",
+   "group": "2027-12",
+   "group_label": "December 2027",
+   "group_order": 24338,
+   "coords": [
+    47.1849,
+    -122.29214
+   ]
+  },
+  {
    "id": "12ks-of-christmas-2027-12-12",
    "name": "12ks of Christmas",
    "date": "2027-12-12",
@@ -11836,6 +11902,38 @@
    "coords": [
     47.60383,
     -122.33006
+   ]
+  },
+  {
+   "id": "christmas-eve-ugly-sweater-2027-12-24",
+   "name": "Christmas Eve Ugly Sweater",
+   "date": "2027-12-24",
+   "time": "9:45 AM",
+   "type": "Race",
+   "distances": "5K, Kids",
+   "distance_tags": [
+    "Kids",
+    "5K"
+   ],
+   "location": "Puyallup, WA",
+   "org": "",
+   "desc": "Ugly Sweater & Elf Dash – Christmas Eve 5K Run/Walk Join us for the 9th Annual Christmas Eve Ugly Sweater & Elf Dash 5K Run/Walk at Bradley Lake Park…",
+   "url": "https://runsignup.com/Race/WA/Puyallup/ChristmasEveUglySweater?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$15–$35",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-275614-1791328893.1218-0.bQXyj9.png",
+   "community_id": "",
+   "group": "2027-12",
+   "group_label": "December 2027",
+   "group_order": 24338,
+   "coords": [
+    47.1849,
+    -122.29214
    ]
   }
  ]
