@@ -1,123 +1,7 @@
 {
- "generated": "2026-12-31T00:00:00Z",
- "count": 396,
+ "generated": "2027-01-01T00:00:00Z",
+ "count": 393,
  "events": [
-  {
-   "id": "brooks-run-club-2026-12-31",
-   "name": "Brooks Run Club",
-   "date": "2026-12-31",
-   "time": "6:00 PM",
-   "type": "Brand Event",
-   "distances": "3-6 miles",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "Brooks Trailhead, 3400 Stone Way N",
-   "org": "Brooks Running",
-   "desc": "Group runs from Brooks HQ, rotating routes, all paces. 15% off at the Trailhead with a race bib.",
-   "url": "https://www.brooksrunning.com/en_us/brooks-run-club",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Tue & Thu",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0,
-   "coords": [
-    47.6497,
-    -122.3424
-   ]
-  },
-  {
-   "id": "fleet-feet-run-club-2026-12-31",
-   "name": "Fleet Feet Run Club",
-   "date": "2026-12-31",
-   "time": "6:00 PM",
-   "type": "Brand Event",
-   "distances": "3-5 miles",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "Capitol Hill and Ballard stores",
-   "org": "Fleet Feet Seattle",
-   "desc": "Social runs from both stores. Thursday is a pub run ending at a brewery.",
-   "url": "https://www.fleetfeet.com/s/seattle",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Tue & Thu",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0
-  },
-  {
-   "id": "thursday-evening-casual-run-2026-12-31",
-   "name": "Thursday Evening Casual Run",
-   "date": "2026-12-31",
-   "time": "6:30 PM",
-   "type": "Club Run",
-   "distances": "3-5 miles",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "Green Lake",
-   "org": "Seattle Green Lake Running Group",
-   "desc": "The most social run of the week. Takeout dinner by the lake after.",
-   "url": "https://www.meetup.com/seattle-greenlake-running-group",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Thu",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0,
-   "coords": [
-    47.6806,
-    -122.3287
-   ]
-  },
-  {
-   "id": "thursday-brewery-run-2026-12-31",
-   "name": "Thursday Brewery Run",
-   "date": "2026-12-31",
-   "time": "Evening",
-   "type": "Club Run",
-   "distances": "5-10K",
-   "distance_tags": [
-    "10K"
-   ],
-   "location": "Rotating breweries in Fremont and Ballard",
-   "org": "Frelard Run Club",
-   "desc": "Social run ending at a brewery. Check Instagram for the week's location.",
-   "url": "",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Thu",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "this-week",
-   "group_label": "This week",
-   "group_order": 0
-  },
   {
    "id": "new-year-s-day-5k-8k-and-prediction-5k-8k-2027-01-01",
    "name": "New Year's Day 5K & 8K and Prediction 5K & 8K",
@@ -1104,9 +988,9 @@
    "source": "manual",
    "image": "",
    "community_id": "",
-   "group": "next-week",
-   "group_label": "Next week",
-   "group_order": 1
+   "group": "this-week",
+   "group_label": "This week",
+   "group_order": 0
   },
   {
    "id": "rise-shine-long-run-2027-01-09",
@@ -1925,6 +1809,31 @@
    "group_order": 1
   },
   {
+   "id": "friday-lake-union-run-2027-01-15",
+   "name": "Friday Lake Union Run",
+   "date": "2027-01-15",
+   "time": "6:00 AM",
+   "type": "Club Run",
+   "distances": "Various",
+   "distance_tags": [],
+   "location": "Lake Union - check Meetup for the exact spot",
+   "org": "Seattle Green Lake Running Group",
+   "desc": "Early Friday miles around Lake Union.",
+   "url": "https://www.meetup.com/seattle-greenlake-running-group",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": true,
+   "schedule": "Every Fri",
+   "source": "manual",
+   "image": "",
+   "community_id": "",
+   "group": "next-week",
+   "group_label": "Next week",
+   "group_order": 1
+  },
+  {
    "id": "alki-beach-run-ongoing",
    "name": "Alki Beach Run",
    "date": null,
@@ -2255,31 +2164,6 @@
    ]
   },
   {
-   "id": "friday-lake-union-run-2027-01-15",
-   "name": "Friday Lake Union Run",
-   "date": "2027-01-15",
-   "time": "6:00 AM",
-   "type": "Club Run",
-   "distances": "Various",
-   "distance_tags": [],
-   "location": "Lake Union - check Meetup for the exact spot",
-   "org": "Seattle Green Lake Running Group",
-   "desc": "Early Friday miles around Lake Union.",
-   "url": "https://www.meetup.com/seattle-greenlake-running-group",
-   "affiliate": false,
-   "affiliate_platform": "",
-   "price": "Free",
-   "free": true,
-   "recurring": true,
-   "schedule": "Every Fri",
-   "source": "manual",
-   "image": "",
-   "community_id": "",
-   "group": "2027-01",
-   "group_label": "January 2027",
-   "group_order": 24327
-  },
-  {
    "id": "rise-shine-long-run-2027-01-16",
    "name": "Rise & Shine Long Run",
    "date": "2027-01-16",
@@ -2301,7 +2185,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -2335,7 +2219,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-284938-1787752891.283-0.bQJVg7.png",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.60383,
@@ -2370,7 +2254,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-286383-1793106593.3483-0.bQ4kkH.png",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.60383,
@@ -2399,7 +2283,7 @@
    "image": "https://heylo-s1.b-cdn.net/communities/d1fdc906-b4d4-4ac4-9788-cd7b5df4b691/events/f857fe23-96d2-4004-bfa4-98747157fcf6.png",
    "community_id": "d1fdc906-b4d4-4ac4-9788-cd7b5df4b691",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -2424,7 +2308,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -2449,7 +2333,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -2481,7 +2365,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-262288-1791329022.7833-0.bQXyl-.png",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.1849,
@@ -2512,7 +2396,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6764,
@@ -2543,7 +2427,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.5595,
@@ -2574,7 +2458,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6689,
@@ -2603,7 +2487,7 @@
    "image": "https://heylo-s1.b-cdn.net/communities/d1fdc906-b4d4-4ac4-9788-cd7b5df4b691/events/9384a214-d196-4c33-a61e-0d84323594b0.png",
    "community_id": "d1fdc906-b4d4-4ac4-9788-cd7b5df4b691",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -2628,7 +2512,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -2659,7 +2543,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6497,
@@ -2690,7 +2574,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -2715,7 +2599,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.507,
@@ -2746,7 +2630,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.561,
@@ -2775,7 +2659,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -2804,7 +2688,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -2831,7 +2715,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -2860,7 +2744,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6497,
@@ -2889,7 +2773,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.52527,
@@ -2920,7 +2804,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -2945,7 +2829,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.66046,
@@ -2976,7 +2860,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.5478,
@@ -3007,7 +2891,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6497,
@@ -3038,7 +2922,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -3065,7 +2949,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -3096,7 +2980,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -3121,7 +3005,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -3146,7 +3030,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -3175,7 +3059,7 @@
    "image": "https://heylo-s1.b-cdn.net/communities/d1fdc906-b4d4-4ac4-9788-cd7b5df4b691/events/f857fe23-96d2-4004-bfa4-98747157fcf6.png",
    "community_id": "d1fdc906-b4d4-4ac4-9788-cd7b5df4b691",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -3200,7 +3084,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -3228,7 +3112,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-299434-1796015636.7629-0.bRdqyu.jpg",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.20619,
@@ -3257,7 +3141,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -3288,7 +3172,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-271541-1767908904.5457-0.bPycyO.png",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.2455,
@@ -3319,7 +3203,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6764,
@@ -3350,7 +3234,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.5595,
@@ -3381,7 +3265,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6689,
@@ -3410,7 +3294,7 @@
    "image": "https://heylo-s1.b-cdn.net/communities/d1fdc906-b4d4-4ac4-9788-cd7b5df4b691/events/9384a214-d196-4c33-a61e-0d84323594b0.png",
    "community_id": "d1fdc906-b4d4-4ac4-9788-cd7b5df4b691",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -3435,7 +3319,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -3466,7 +3350,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6497,
@@ -3497,7 +3381,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -3522,7 +3406,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "no_geocode": true
   },
@@ -3550,7 +3434,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.561,
@@ -3579,7 +3463,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -3608,7 +3492,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -3635,7 +3519,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -3664,7 +3548,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6497,
@@ -3693,7 +3577,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.52527,
@@ -3724,7 +3608,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -3749,7 +3633,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.66046,
@@ -3780,7 +3664,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.5478,
@@ -3811,7 +3695,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6497,
@@ -3842,7 +3726,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -3869,7 +3753,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -3900,7 +3784,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -3925,7 +3809,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -3950,7 +3834,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -3984,7 +3868,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-285107-1787795778.9654-0.bQJ5Lc.png",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.60383,
@@ -4018,7 +3902,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-286418-1794068138.6521-0.bQ706Q.png",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.60383,
@@ -4047,7 +3931,7 @@
    "image": "https://heylo-s1.b-cdn.net/communities/d1fdc906-b4d4-4ac4-9788-cd7b5df4b691/events/f857fe23-96d2-4004-bfa4-98747157fcf6.png",
    "community_id": "d1fdc906-b4d4-4ac4-9788-cd7b5df4b691",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -4072,7 +3956,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327
   },
   {
@@ -4097,7 +3981,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.6806,
@@ -4126,7 +4010,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race52969-logo-0.bLzsYX.png",
    "community_id": "",
    "group": "2027-01",
-   "group_label": "January 2027",
+   "group_label": "January",
    "group_order": 24327,
    "coords": [
     47.2455,
@@ -4157,7 +4041,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6764,
@@ -4188,7 +4072,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.5595,
@@ -4219,7 +4103,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6689,
@@ -4248,7 +4132,7 @@
    "image": "https://heylo-s1.b-cdn.net/communities/d1fdc906-b4d4-4ac4-9788-cd7b5df4b691/events/9384a214-d196-4c33-a61e-0d84323594b0.png",
    "community_id": "d1fdc906-b4d4-4ac4-9788-cd7b5df4b691",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -4273,7 +4157,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -4304,7 +4188,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6497,
@@ -4335,7 +4219,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -4360,7 +4244,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.5793,
@@ -4391,7 +4275,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.561,
@@ -4420,7 +4304,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -4449,7 +4333,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -4476,7 +4360,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -4505,7 +4389,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6497,
@@ -4534,7 +4418,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.52527,
@@ -4565,7 +4449,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -4590,7 +4474,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.66046,
@@ -4621,7 +4505,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.5478,
@@ -4652,7 +4536,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6497,
@@ -4683,7 +4567,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -4710,7 +4594,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -4741,7 +4625,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -4766,7 +4650,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -4791,7 +4675,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -4820,7 +4704,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -4845,7 +4729,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6275,
@@ -4878,7 +4762,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-219183-1794410659.4862-0.bQ9iIJ.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.97934,
@@ -4907,7 +4791,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -4936,7 +4820,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race52968-logo-0.bLzsYC.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.60176,
@@ -4967,7 +4851,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6764,
@@ -4998,7 +4882,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.5595,
@@ -5029,7 +4913,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6689,
@@ -5060,7 +4944,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6275,
@@ -5089,7 +4973,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -5120,7 +5004,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6497,
@@ -5151,7 +5035,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -5176,7 +5060,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.5301,
@@ -5207,7 +5091,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.561,
@@ -5236,7 +5120,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -5265,7 +5149,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -5292,7 +5176,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -5321,7 +5205,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6497,
@@ -5350,7 +5234,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.52527,
@@ -5381,7 +5265,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -5406,7 +5290,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.66046,
@@ -5437,7 +5321,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.5478,
@@ -5468,7 +5352,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6497,
@@ -5499,7 +5383,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -5526,7 +5410,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -5557,7 +5441,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -5582,7 +5466,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -5610,7 +5494,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-128919-1790301451.801-0.bQTDul.jpg",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.60383,
@@ -5639,7 +5523,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -5673,7 +5557,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-286696-1792546609.1009-0.bQ2bCX.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.60383,
@@ -5707,7 +5591,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-285801-1787818654.8021-0.bQJ_kE.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.60383,
@@ -5736,7 +5620,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -5761,7 +5645,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6275,
@@ -5792,7 +5676,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-266507-1767218481.5103-0.bPvz0X.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.30831,
@@ -5825,7 +5709,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-265184-1794410765.5953-0.bQ9iKn.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.97934,
@@ -5857,7 +5741,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race155714-logo-0.bLsaKW.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.61442,
@@ -5886,7 +5770,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -5920,7 +5804,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race37523-logo-0.bEl3vi.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.60383,
@@ -5951,7 +5835,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-61011-1770058116.9737-0.bPGpge.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.60383,
@@ -5982,7 +5866,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6764,
@@ -6013,7 +5897,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.5595,
@@ -6044,7 +5928,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6689,
@@ -6075,7 +5959,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6275,
@@ -6104,7 +5988,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -6135,7 +6019,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6497,
@@ -6166,7 +6050,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -6191,7 +6075,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.507,
@@ -6222,7 +6106,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.561,
@@ -6251,7 +6135,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -6280,7 +6164,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -6307,7 +6191,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -6336,7 +6220,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6497,
@@ -6365,7 +6249,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.52527,
@@ -6396,7 +6280,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -6421,7 +6305,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.66046,
@@ -6452,7 +6336,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.5478,
@@ -6483,7 +6367,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6497,
@@ -6514,7 +6398,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -6541,7 +6425,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -6572,7 +6456,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -6597,7 +6481,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -6622,7 +6506,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -6651,7 +6535,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -6676,7 +6560,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6275,
@@ -6705,7 +6589,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -6734,7 +6618,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race52967-logo-0.bLzsYm.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     48.00747,
@@ -6765,7 +6649,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6764,
@@ -6796,7 +6680,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.5595,
@@ -6827,7 +6711,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6689,
@@ -6858,7 +6742,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6275,
@@ -6887,7 +6771,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -6918,7 +6802,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6497,
@@ -6949,7 +6833,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -6974,7 +6858,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "no_geocode": true
   },
@@ -7002,7 +6886,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.561,
@@ -7031,7 +6915,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -7060,7 +6944,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -7087,7 +6971,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -7116,7 +7000,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6497,
@@ -7145,7 +7029,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.52527,
@@ -7176,7 +7060,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -7201,7 +7085,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.66046,
@@ -7232,7 +7116,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.5478,
@@ -7263,7 +7147,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6497,
@@ -7294,7 +7178,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -7321,7 +7205,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.6806,
@@ -7352,7 +7236,32 @@
    "image": "",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
+   "group_order": 24328
+  },
+  {
+   "id": "friday-lake-union-run-2027-02-26",
+   "name": "Friday Lake Union Run",
+   "date": "2027-02-26",
+   "time": "6:00 AM",
+   "type": "Club Run",
+   "distances": "Various",
+   "distance_tags": [],
+   "location": "Lake Union - check Meetup for the exact spot",
+   "org": "Seattle Green Lake Running Group",
+   "desc": "Early Friday miles around Lake Union.",
+   "url": "https://www.meetup.com/seattle-greenlake-running-group",
+   "affiliate": false,
+   "affiliate_platform": "",
+   "price": "Free",
+   "free": true,
+   "recurring": true,
+   "schedule": "Every Fri",
+   "source": "manual",
+   "image": "",
+   "community_id": "",
+   "group": "2027-02",
+   "group_label": "February",
    "group_order": 24328
   },
   {
@@ -7381,7 +7290,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-247761-1758140882.0024-0.bOYXNs.jpg",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.60383,
@@ -7413,7 +7322,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-285588-1794423543.4779-0.bQ9lR3.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.75458,
@@ -7447,7 +7356,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289796-1787663278.8511-0.bQJzoU.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.60383,
@@ -7481,7 +7390,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289010-1787824011.9148-0.bQKaEl.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.60383,
@@ -7513,7 +7422,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race153939-scaled-logo-0.bMiu4O.png",
    "community_id": "",
    "group": "2027-02",
-   "group_label": "February 2027",
+   "group_label": "February",
    "group_order": 24328,
    "coords": [
     47.75458,
@@ -7544,7 +7453,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-93861-1765475413.3291-0.bPoWrv.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.66941,
@@ -7578,7 +7487,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-275074-1787649727.8765-0.bQJv6_.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.60383,
@@ -7612,7 +7521,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-285107-1787795778.9654-0.bQJ5Lc.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.60383,
@@ -7645,7 +7554,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-219184-1794410971.1465-0.bQ9iNB.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.97934,
@@ -7674,7 +7583,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race52967-logo-0.bLzsYm.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.2455,
@@ -7706,7 +7615,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-277062-1791328429.0127-0.bQXycT.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.1849,
@@ -7739,7 +7648,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-148838-1773269991.5713-0.bPSFpN.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.2455,
@@ -7772,7 +7681,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-265185-1794411069.4806-0.bQ9iO9.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.97934,
@@ -7804,7 +7713,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race123548-logo-0.bJkGix.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.38269,
@@ -7836,7 +7745,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.67654,
@@ -7868,7 +7777,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race157579-logo-0.bLFpiQ.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.60383,
@@ -7899,7 +7808,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-265565-1761849817.3824-0.bPa7hz.jpg",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.60383,
@@ -7932,7 +7841,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-270318-1796683165.0875-0.bRfZwD.jpg",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.52895,
@@ -7966,7 +7875,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289127-1787841921.3447-0.bQKe2b.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.60383,
@@ -8001,7 +7910,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-287619-1792478734.9699-0.bQ1W4o.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.60383,
@@ -8032,7 +7941,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-300524-1797453582.9723-0.bRiVCo.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.20478,
@@ -8063,7 +7972,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-245794-1765490823.6185-0.bPo0ch.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.60383,
@@ -8095,7 +8004,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-219524-1790118207.4219-0.bQSWK_.jpg",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.60383,
@@ -8124,7 +8033,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race52945-logo-0.bLzsXy.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.32597,
@@ -8158,7 +8067,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289340-1787922526.713-0.bQKyHE.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.60383,
@@ -8192,7 +8101,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289812-1788145718.0619-0.bQLpa2.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.60383,
@@ -8225,7 +8134,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-283963-1780185068.8751-0.bQg3FS.png",
    "community_id": "",
    "group": "2027-03",
-   "group_label": "March 2027",
+   "group_label": "March",
    "group_order": 24329,
    "coords": [
     47.97934,
@@ -8256,7 +8165,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-221349-1774549917.7904-0.bPXxUD.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.60383,
@@ -8289,7 +8198,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-219185-1794412428.2042-0.bQ9i-m.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.97934,
@@ -8318,7 +8227,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race52965-logo-0.bLzsXO.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.36642,
@@ -8350,7 +8259,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-270984-1795481953.7988-0.bRbofH.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.1849,
@@ -8384,7 +8293,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289806-1788171259.0914-0.bQLvp7.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.60383,
@@ -8418,7 +8327,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-287454-1787927483.3666-0.bQKzU7.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.60383,
@@ -8451,7 +8360,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-265187-1794412594.9909-0.bQ9jaY.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.97934,
@@ -8485,7 +8394,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race71768-logo-0.bLv1QJ.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.60383,
@@ -8516,7 +8425,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-271078-1767474876.605-0.bPwyA8.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.1849,
@@ -8547,7 +8456,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-284991-1781602634.7297-0.bQmrLk.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.66941,
@@ -8579,7 +8488,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-269360-1765517839.2411-0.bPo6Op.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.60383,
@@ -8608,7 +8517,7 @@
    "image": "https://cdn.raceroster.com/event-logo/d24p24agsffjzd7h._original.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.60383,
@@ -8642,7 +8551,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-287488-1787973236.425-0.bQKK50.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.60383,
@@ -8676,7 +8585,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-286246-1788173212.6614-0.bQLvUC.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.60383,
@@ -8708,7 +8617,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-245879-1737088917.9657-0.bNID-v.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.20478,
@@ -8741,7 +8650,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-252339-1767395864.728-0.bPwfiy.jpg",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.60383,
@@ -8773,7 +8682,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-219533-1790118525.563-0.bQSWP9.jpg",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.60383,
@@ -8805,7 +8714,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-245863-1763673466.258-0.bPh4v6.png",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.61442,
@@ -8836,7 +8745,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-273762-1770778428.2199-0.bPI-88.jpg",
    "community_id": "",
    "group": "2027-04",
-   "group_label": "April 2027",
+   "group_label": "April",
    "group_order": 24330,
    "coords": [
     47.30831,
@@ -8870,7 +8779,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-205967-1769040359.9697-0.bPCwNN.jpg",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.2455,
@@ -8903,42 +8812,11 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-219186-1795041771.153-0.bQ_INR.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.97934,
     -122.2127
-   ]
-  },
-  {
-   "id": "atfs-garage-sale-5k-2027-05-01",
-   "name": "ATFS! Garage Sale 5K",
-   "date": "2027-05-01",
-   "time": "9:00 AM",
-   "type": "Race",
-   "distances": "5K",
-   "distance_tags": [
-    "5K"
-   ],
-   "location": "Auburn, WA",
-   "org": "",
-   "desc": "Looking for a race that’s a little different? The ATFS! Garage Sale 5K is happening Saturday, May 1, 2027! Come run or walk, bring your friends and…",
-   "url": "https://runsignup.com/Race/WA/Auburn/ATFSGarageSale5K?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
-   "affiliate": true,
-   "affiliate_platform": "RunSignUp",
-   "price": "$10",
-   "free": false,
-   "recurring": false,
-   "schedule": "",
-   "source": "runsignup",
-   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-271080-1791328504.4647-0.bQXyd4.png",
-   "community_id": "",
-   "group": "2027-05",
-   "group_label": "May 2027",
-   "group_order": 24331,
-   "coords": [
-    47.30754,
-    -122.23018
    ]
   },
   {
@@ -8965,7 +8843,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race69925-logo-0.bH1H7Y.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.17176,
@@ -8997,7 +8875,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-129865-1790117943.3823-0.bQSWG3.jpg",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.60383,
@@ -9030,7 +8908,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race65022-logo-0.bLfUcE.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.67654,
@@ -9063,7 +8941,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-221514-1774543398.1824-0.bPXwiM.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.97934,
@@ -9097,7 +8975,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-288892-1789477675.7869-0.bQQumR.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.60383,
@@ -9131,7 +9009,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-286247-1787647708.0915-0.bQJvBC.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.60383,
@@ -9163,7 +9041,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-265188-1794412746.6637-0.bQ9jdk.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.97934,
@@ -9196,7 +9074,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-220559-1797367840.9468-0.bRiAGG.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.65151,
@@ -9227,7 +9105,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-245686-1771963808.2283-0.bPNGwG.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.76232,
@@ -9260,7 +9138,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/img/logos/genericWebsiteLogos/running-shoe-300px.bMjMog.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.9474,
@@ -9292,7 +9170,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-256038-1777564959.1903-0.bP830F.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.66941,
@@ -9324,7 +9202,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-283962-1780182737.0735-0.bQg27r.jpg",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     48.00747,
@@ -9356,7 +9234,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-225847-1797276213.2071-0.bRiei1.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.60383,
@@ -9388,7 +9266,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race133944-logo-0.bLgiNl.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.20478,
@@ -9422,7 +9300,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289801-1788419886.9104-0.bQMr8U.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.60383,
@@ -9453,7 +9331,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-206484-1796749610.592-0.bRgdKQ.jpg",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.60383,
@@ -9485,7 +9363,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race153941-scaled-logo-0.bMiu4O.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.75458,
@@ -9514,7 +9392,7 @@
    "image": "https://cdn.raceroster.com/event-logo/dbvskr3z93atv6n5._original.png",
    "community_id": "",
    "group": "2027-05",
-   "group_label": "May 2027",
+   "group_label": "May",
    "group_order": 24331,
    "coords": [
     47.67654,
@@ -9545,7 +9423,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-286511-1783397169.2024-0.bQthSX.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.60383,
@@ -9577,7 +9455,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-100639-1798053028.48-0.bRlbYK.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.60383,
@@ -9608,7 +9486,7 @@
    "image": "https://cdn.raceroster.com/event-logo/mmq5rfce2k94z7rq._original.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.60383,
@@ -9637,7 +9515,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-221120-1798476903.0602-0.bRmPrN.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.2455,
@@ -9670,7 +9548,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-96793-1791053978.3673-0.bQWvcA.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.36642,
@@ -9702,7 +9580,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-219187-1794412859.4032-0.bQ9je7.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.97934,
@@ -9731,7 +9609,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race51828-logo-0.bz-GQZ.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.65151,
@@ -9766,7 +9644,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-288892-1789477675.7869-0.bQQumR.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.60383,
@@ -9799,7 +9677,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-66760-1771636131.6588-0.bPMqwJ.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.60383,
@@ -9832,7 +9710,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-129217-1796778893.8094-0.bRgkUn.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.2455,
@@ -9864,7 +9742,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-265190-1794412939.8962-0.bQ9jgl.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.97934,
@@ -9895,7 +9773,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-247527-1794020441.4663-0.bQ7Prz.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.75458,
@@ -9926,7 +9804,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-131948-1740684749.083-0.bNWl3n.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.60383,
@@ -9957,7 +9835,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-274302-1770764531.6166-0.bPI7JZ.jpg",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.30831,
@@ -9988,7 +9866,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289053-1787611664.7155-0.bQJmOq.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     48.00747,
@@ -10022,7 +9900,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-288892-1789477675.7869-0.bQQumR.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.60383,
@@ -10055,7 +9933,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race38818-logo-0.byBxsj.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.64751,
@@ -10087,7 +9965,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-300537-1798317210.7918-0.bRmcsA.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.1849,
@@ -10118,7 +9996,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race142022-scaled-logo-0.bMiuCU.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.75458,
@@ -10150,7 +10028,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-274800-1788187557.5382-0.bQLzoL.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.60383,
@@ -10182,7 +10060,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-280504-1777434946.2777-0.bP8yfc.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.32597,
@@ -10213,7 +10091,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race53471-logo-0.bAa1AL.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.20478,
@@ -10244,7 +10122,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race57047-logo-0.bLsxEh.png",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.36642,
@@ -10273,7 +10151,7 @@
    "image": "https://cdn.raceroster.com/event-logo/vap7yy2u53kcuaen._original.jpg",
    "community_id": "",
    "group": "2027-06",
-   "group_label": "June 2027",
+   "group_label": "June",
    "group_order": 24332,
    "coords": [
     47.53488,
@@ -10304,7 +10182,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-274487-1797458607.1394-0.bRiWQV.png",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.1849,
@@ -10336,7 +10214,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-219188-1796836688.7164-0.bRgy1q.png",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.97934,
@@ -10367,7 +10245,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-247647-1740079372.0577-0.bNT4em.png",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.81057,
@@ -10398,7 +10276,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-52581-1782274723.4209-0.bQo1QJ.png",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.64751,
@@ -10431,7 +10309,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-281218-1778197718.3529-0.bP_stw.png",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.65151,
@@ -10464,7 +10342,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-273486-1797387293.1202-0.bRiFqD.png",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.97934,
@@ -10495,7 +10373,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-278570-1798318591.1062-0.bRmcN_.png",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.20478,
@@ -10527,7 +10405,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-273262-1769565155.1715-0.bPEwVJ.png",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.60383,
@@ -10558,7 +10436,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-280237-1776118509.0401-0.bP3wRT.jpg",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.67654,
@@ -10593,7 +10471,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-288892-1789477675.7869-0.bQQumR.png",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.60383,
@@ -10622,7 +10500,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-288501-1791328568.0489-0.bQXye4.png",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.1849,
@@ -10654,7 +10532,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-80748-1771869139.469-0.bPNjpt.png",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.60383,
@@ -10685,7 +10563,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-254748-1798319981.7728-0.bRmc9T.png",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.1849,
@@ -10716,7 +10594,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race53309-logo-0.bAa1Bh.png",
    "community_id": "",
    "group": "2027-07",
-   "group_label": "July 2027",
+   "group_label": "July",
    "group_order": 24333,
    "coords": [
     47.38269,
@@ -10748,7 +10626,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race57331-logo-0.bAPU2C.png",
    "community_id": "",
    "group": "2027-08",
-   "group_label": "August 2027",
+   "group_label": "August",
    "group_order": 24334,
    "coords": [
     47.66941,
@@ -10782,7 +10660,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-288892-1789477675.7869-0.bQQumR.png",
    "community_id": "",
    "group": "2027-08",
-   "group_label": "August 2027",
+   "group_label": "August",
    "group_order": 24334,
    "coords": [
     47.60383,
@@ -10813,7 +10691,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-62338-1786382622.6373-0.bQEGKE.png",
    "community_id": "",
    "group": "2027-08",
-   "group_label": "August 2027",
+   "group_label": "August",
    "group_order": 24334,
    "coords": [
     47.60383,
@@ -10845,7 +10723,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-284241-1780544117.4858-0.bQipj1.png",
    "community_id": "",
    "group": "2027-08",
-   "group_label": "August 2027",
+   "group_label": "August",
    "group_order": 24334,
    "coords": [
     47.42088,
@@ -10878,7 +10756,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-221575-1786400634.8548-0.bQEK96.png",
    "community_id": "",
    "group": "2027-08",
-   "group_label": "August 2027",
+   "group_label": "August",
    "group_order": 24334,
    "coords": [
     47.22582,
@@ -10909,7 +10787,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-251468-1743550831.0641-0.bN7hLV.png",
    "community_id": "",
    "group": "2027-08",
-   "group_label": "August 2027",
+   "group_label": "August",
    "group_order": 24334,
    "coords": [
     47.60383,
@@ -10938,7 +10816,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-08",
-   "group_label": "August 2027",
+   "group_label": "August",
    "group_order": 24334,
    "coords": [
     47.62055,
@@ -10969,11 +10847,42 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-274949-1783985485.6456-0.bQvxvn.png",
    "community_id": "",
    "group": "2027-08",
-   "group_label": "August 2027",
+   "group_label": "August",
    "group_order": 24334,
    "coords": [
     47.18702,
     -122.17023
+   ]
+  },
+  {
+   "id": "atfs-garage-sale-5k-2027-08-21",
+   "name": "ATFS! Garage Sale 5K",
+   "date": "2027-08-21",
+   "time": "9:00 AM",
+   "type": "Race",
+   "distances": "5K",
+   "distance_tags": [
+    "5K"
+   ],
+   "location": "Auburn, WA",
+   "org": "",
+   "desc": "Looking for a race that’s a little different? The ATFS! Garage Sale 5K is happening Saturday, August 21, 2027! Come run or walk, bring your friends…",
+   "url": "https://runsignup.com/Race/WA/Auburn/ATFSGarageSale5K?aflt_token=wc7B47h8BqW9drLnekNygSAMxqwhqsnt",
+   "affiliate": true,
+   "affiliate_platform": "RunSignUp",
+   "price": "$10",
+   "free": false,
+   "recurring": false,
+   "schedule": "",
+   "source": "runsignup",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-271080-1791328504.4647-0.bQXyd4.png",
+   "community_id": "",
+   "group": "2027-08",
+   "group_label": "August",
+   "group_order": 24334,
+   "coords": [
+    47.30754,
+    -122.23018
    ]
   },
   {
@@ -11002,7 +10911,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/img/logos/genericWebsiteLogos/running-shoe-300px.bMjMog.png",
    "community_id": "",
    "group": "2027-08",
-   "group_label": "August 2027",
+   "group_label": "August",
    "group_order": 24334,
    "coords": [
     47.9474,
@@ -11034,7 +10943,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-148978-1769741990.4444-0.bPFb6M.png",
    "community_id": "",
    "group": "2027-08",
-   "group_label": "August 2027",
+   "group_label": "August",
    "group_order": 24334,
    "coords": [
     47.60383,
@@ -11067,7 +10976,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-81306-1780692147.0407-0.bQiZsZ.jpg",
    "community_id": "",
    "group": "2027-08",
-   "group_label": "August 2027",
+   "group_label": "August",
    "group_order": 24334,
    "coords": [
     47.60383,
@@ -11101,7 +11010,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-45555-1798338396.9701-0.bRmhDC.png",
    "community_id": "",
    "group": "2027-08",
-   "group_label": "August 2027",
+   "group_label": "August",
    "group_order": 24334,
    "coords": [
     47.49578,
@@ -11133,7 +11042,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race133944-logo-0.bLgiNl.png",
    "community_id": "",
    "group": "2027-09",
-   "group_label": "September 2027",
+   "group_label": "September",
    "group_order": 24335,
    "coords": [
     47.20478,
@@ -11164,7 +11073,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race147339-logo-0.bKCeQA.png",
    "community_id": "",
    "group": "2027-09",
-   "group_label": "September 2027",
+   "group_label": "September",
    "group_order": 24335,
    "coords": [
     47.66941,
@@ -11193,7 +11102,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-239526-1733343086.9115-0.bNulDU.png",
    "community_id": "",
    "group": "2027-09",
-   "group_label": "September 2027",
+   "group_label": "September",
    "group_order": 24335,
    "coords": [
     46.93274,
@@ -11226,7 +11135,7 @@
    "image": "",
    "community_id": "",
    "group": "2027-09",
-   "group_label": "September 2027",
+   "group_label": "September",
    "group_order": 24335,
    "coords": [
     47.61442,
@@ -11257,7 +11166,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-40602-1787096621.0413-0.bQHo4T.png",
    "community_id": "",
    "group": "2027-09",
-   "group_label": "September 2027",
+   "group_label": "September",
    "group_order": 24335,
    "coords": [
     47.60383,
@@ -11289,7 +11198,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-274865-1798479805.762-0.bRmP-9.png",
    "community_id": "",
    "group": "2027-09",
-   "group_label": "September 2027",
+   "group_label": "September",
    "group_order": 24335,
    "coords": [
     47.1849,
@@ -11321,7 +11230,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race160963-scaled-logo-0.bMiv5T.png",
    "community_id": "",
    "group": "2027-09",
-   "group_label": "September 2027",
+   "group_label": "September",
    "group_order": 24335,
    "coords": [
     47.75458,
@@ -11353,7 +11262,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-256466-1750379391.5558-0.bOvkT_.png",
    "community_id": "",
    "group": "2027-10",
-   "group_label": "October 2027",
+   "group_label": "October",
    "group_order": 24336,
    "coords": [
     47.36642,
@@ -11384,7 +11293,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289969-1787239439.0743-0.bQHXWp.jpg",
    "community_id": "",
    "group": "2027-10",
-   "group_label": "October 2027",
+   "group_label": "October",
    "group_order": 24336,
    "coords": [
     47.2455,
@@ -11415,7 +11324,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289647-1791504175.3375-0.bQYc8V.jpg",
    "community_id": "",
    "group": "2027-10",
-   "group_label": "October 2027",
+   "group_label": "October",
    "group_order": 24336,
    "coords": [
     47.2455,
@@ -11447,7 +11356,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-235752-1774398514.6044-0.bPWYWY.png",
    "community_id": "",
    "group": "2027-10",
-   "group_label": "October 2027",
+   "group_label": "October",
    "group_order": 24336,
    "coords": [
     47.75458,
@@ -11478,7 +11387,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-236255-1781839409.1147-0.bQnlyX.png",
    "community_id": "",
    "group": "2027-10",
-   "group_label": "October 2027",
+   "group_label": "October",
    "group_order": 24336,
    "coords": [
     47.60383,
@@ -11512,7 +11421,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/races/race42063-logo-0.bz7IaS.png",
    "community_id": "",
    "group": "2027-10",
-   "group_label": "October 2027",
+   "group_label": "October",
    "group_order": 24336,
    "coords": [
     48.00747,
@@ -11544,7 +11453,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-59982-1756263071.8939-0.bORNkF.png",
    "community_id": "",
    "group": "2027-10",
-   "group_label": "October 2027",
+   "group_label": "October",
    "group_order": 24336,
    "coords": [
     47.60383,
@@ -11576,7 +11485,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-275497-1798666998.5233-0.bRnxR2.png",
    "community_id": "",
    "group": "2027-10",
-   "group_label": "October 2027",
+   "group_label": "October",
    "group_order": 24336,
    "coords": [
     47.1849,
@@ -11609,7 +11518,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-65232-1782343223.7538-0.bQpgy3.jpg",
    "community_id": "",
    "group": "2027-10",
-   "group_label": "October 2027",
+   "group_label": "October",
    "group_order": 24336,
    "coords": [
     47.60383,
@@ -11642,7 +11551,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-216966-1786897846.8205-0.bQGEw2.png",
    "community_id": "",
    "group": "2027-11",
-   "group_label": "November 2027",
+   "group_label": "November",
    "group_order": 24337,
    "coords": [
     47.22582,
@@ -11673,7 +11582,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-260662-1791328757.7189-0.bQXyh1.png",
    "community_id": "",
    "group": "2027-11",
-   "group_label": "November 2027",
+   "group_label": "November",
    "group_order": 24337,
    "coords": [
     47.2455,
@@ -11705,7 +11614,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-292033-1790109453.6315-0.bQSUCn.png",
    "community_id": "",
    "group": "2027-11",
-   "group_label": "November 2027",
+   "group_label": "November",
    "group_order": 24337,
    "coords": [
     47.67654,
@@ -11737,7 +11646,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-283253-1791327607.5341-0.bQXx13.png",
    "community_id": "",
    "group": "2027-11",
-   "group_label": "November 2027",
+   "group_label": "November",
    "group_order": 24337,
    "coords": [
     47.1849,
@@ -11770,7 +11679,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-242485-1732584020.2157-0.bNrsju.png",
    "community_id": "",
    "group": "2027-11",
-   "group_label": "November 2027",
+   "group_label": "November",
    "group_order": 24337,
    "coords": [
     47.60383,
@@ -11802,7 +11711,7 @@
    "image": "https://cdn.raceroster.com/event-logo/w9zdrugsnctu6xyk._original.png",
    "community_id": "",
    "group": "2027-11",
-   "group_label": "November 2027",
+   "group_label": "November",
    "group_order": 24337,
    "coords": [
     47.60383,
@@ -11833,7 +11742,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-275599-1791328857.0695-0.bQXyjz.png",
    "community_id": "",
    "group": "2027-12",
-   "group_label": "December 2027",
+   "group_label": "December",
    "group_order": 24338,
    "coords": [
     47.1849,
@@ -11865,7 +11774,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-292709-1791044572.0573-0.bQWsVC.jpg",
    "community_id": "",
    "group": "2027-12",
-   "group_label": "December 2027",
+   "group_label": "December",
    "group_order": 24338,
    "coords": [
     47.66941,
@@ -11897,7 +11806,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-216909-1797872195.681-0.bRkvPd.jpg",
    "community_id": "",
    "group": "2027-12",
-   "group_label": "December 2027",
+   "group_label": "December",
    "group_order": 24338,
    "coords": [
     47.60383,
@@ -11929,7 +11838,7 @@
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-275614-1791328893.1218-0.bQXyj9.png",
    "community_id": "",
    "group": "2027-12",
-   "group_label": "December 2027",
+   "group_label": "December",
    "group_order": 24338,
    "coords": [
     47.1849,
